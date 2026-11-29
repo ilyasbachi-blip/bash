@@ -15,7 +15,7 @@ Dépôt d'Ilyes Bachi (CookWithBash) : créateur culinaire français, cuisine al
 
 ## Contenu
 
-- `radar-recettes/` : la veille hebdomadaire (page HTML, données par semaine, catalogues saison / classiques / astuces, scripts). Lire `radar-recettes/README.md` avant d'y toucher. La procédure du lundi est la skill `radar-hebdo` (`.claude/skills/radar-hebdo/SKILL.md`).
+- `radar-recettes/` : la veille hebdomadaire (page HTML, données par semaine, catalogues saison / classiques / astuces, scripts). Lire `radar-recettes/README.md` avant d'y toucher. La procédure (quotidienne : compléter la semaine en cours sans rien effacer ; le lundi : ouvrir la semaine) est la skill `radar-hebdo` (`.claude/skills/radar-hebdo/SKILL.md`), exécutée par la tâche planifiée « Radar recettes quotidien » à 9 h 52.
 
 ## Où vivent les autres pièces (côté claude.ai, pas dans ce dépôt)
 

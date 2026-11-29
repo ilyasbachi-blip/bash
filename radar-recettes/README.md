@@ -1,6 +1,6 @@
 # Radar recettes
 
-Veille hebdomadaire de CookWithBash : ce qui a percé sur les réseaux, ce que la saison appelle, les classiques toujours recherchés, les astuces du moment. Une page HTML, quatre rubriques, une semaine = un fichier.
+Veille de CookWithBash, complétée chaque jour : ce qui a percé sur les réseaux, ce que la saison appelle, les classiques toujours recherchés, les astuces du moment, et ce qu'Ilyes a décidé de tourner. Une page HTML, une semaine = un fichier qui grossit du lundi au dimanche (on n'y enlève jamais rien).
 
 ## Arborescence
 
@@ -50,9 +50,11 @@ Les lignes « À faire » qui ont un jour de tournage deviennent des événement
 
 Ce qui y figure (titre du plat, priorité, jour) est public comme le reste du dépôt : pas de chiffre, pas de donnée de compte.
 
-## Cycle hebdomadaire
+## Cycle quotidien
 
-1. `python3 scripts/semaine.py new` puis remplir le fichier (ou lancer la skill `radar-hebdo`).
+La tâche planifiée « Radar recettes quotidien » (9 h 52 Paris, tous les jours) suit la skill `radar-hebdo` : lundi elle ouvre la semaine, chaque jour elle complète la même semaine (viraux, formats, focus), met à jour les catalogues si besoin, régénère le calendrier et pousse sur `main`. À la main :
+
+1. `python3 scripts/semaine.py new` le lundi, puis compléter le fichier de la semaine en cours les autres jours (ou lancer la skill `radar-hebdo`).
 2. `python3 scripts/semaine.py check data/semaines/<id>.json`
 3. `python3 scripts/build_page.py`
 4. Écrire la semaine dans la base de la page (ArtifactData) ou republier `dist/radar-recettes.html` sur la même url.
