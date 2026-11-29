@@ -50,7 +50,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .sec-head .sub{color:var(--muted);font-size:13px;max-width:72ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:8px;min-width:0}
-.card.s-fait{border-color:var(--ok)} .s-non{opacity:.7;border-style:dashed}
+.card.s-fait{border-color:var(--ok)} .s-non{opacity:.7;border-style:dashed} .s-tourne{border-color:var(--sun)} .ctl select.tourne{color:#7A5A0E;border-color:var(--sun)}
 .row{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
 .rank{font-family:var(--display);font-weight:800;font-size:13px;color:var(--accent);background:var(--accent-soft);border-radius:8px;padding:2px 7px;white-space:nowrap}
 .src{font-size:12.5px;color:var(--muted);line-height:1.4}
@@ -122,7 +122,8 @@ footer{margin-top:34px;font-size:12px;color:var(--muted);max-width:80ch}
   <select id="fStatus" aria-label="Filtrer par statut">
     <option value="">Tout</option>
     <option value="todo">À faire</option>
-    <option value="fait">Fait</option>
+    <option value="tourne">Tourné, à publier</option>
+    <option value="fait">Publié</option>
     <option value="non">Pas pour moi</option>
     <option value="none">Pas encore trié</option>
   </select>
@@ -138,7 +139,7 @@ footer{margin-top:34px;font-size:12px;color:var(--muted);max-width:80ch}
 <script>
 (function(){
 'use strict';
-const TABS=[['semaine','Cette semaine'],['tourner','À tourner'],['saison','C’est la saison'],['classiques','Les classiques'],['astuces','Astuces'],['archives','Semaines passées']];
+const TABS=[['semaine','Cette semaine'],['tourner','À tourner'],['boite','Dans la boîte'],['reposts','Reposts'],['saison','C’est la saison'],['classiques','Les classiques'],['astuces','Astuces'],['archives','Semaines passées']];
 // Calendrier Apple : fichier .ics régénéré depuis les statuts (scripts/calendrier.py), hébergé dans le dépôt public du radar.
 const ICS_URL='https://raw.githubusercontent.com/ilyasbachi-blip/bash/main/radar-recettes/dist/a-tourner.ics';
 const MONTH_FR=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
@@ -152,8 +153,12 @@ const CLASSIQUES=__CLASSIQUES__;
 
 // ---------- Astuces (hiver / été) ----------
 const ASTUCES=__ASTUCES__;
+// ---------- Reposts (sa liste du 29 nov. 2026, croisée avec l'historique TikTok/Instagram) et ce qui est déjà tourné (projets CapCut) ----------
+const REPOSTS=__REPOSTS__;
+const TOURNES=__TOURNES__;
 
-const STATUS={'':'Statut…',todo:'À faire',fait:'Fait',non:'Pas pour moi'};
+const STATUS={'':'Statut…',todo:'À faire',tourne:'Tourné, à publier',fait:'Publié',non:'Pas pour moi'};
+const VERDICT={ok:['ok','repost possible'],tiktok:['n','repost TikTok seulement'],angle:['n','seulement avec un angle neuf'],attendre:['n','attendre la date'],non:['no','non'],mesurer:['n','publié : à mesurer']};
 const PRIO={'1':'Priorité 1 · cette semaine','2':'Priorité 2 · bientôt','3':'Priorité 3 · plus tard'};
 const PRIO_SHORT={'1':'P1 · cette semaine','2':'P2 · bientôt','3':'P3 · plus tard','':'sans priorité'};
 const ASTUCES_LABEL={hiver:'Astuce d’hiver',ete:'Astuce d’été',bases:'Épices et mélanges',frigo:'Bases du frigo'};
@@ -177,6 +182,8 @@ function fmtDate(iso){ if(!iso||!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return ''; con
 function meta(id){
   const p=id.split(':');
   if(p[0]==='c') return {t:id.slice(2), o:'Classique'};
+  if(p[0]==='r'){ const it=REPOSTS.find(x=>x.t===id.slice(2)); return {t:it?it.t:id.slice(2), o:'Repost', moi:it?it.a:''}; }
+  if(p[0]==='b'){ const g=TOURNES[p[1]]||[]; const it=g[Number(p[2])]; return {t:it?it[0]:id, o:p[1]==='montee'?'Dans la boîte · montée':'Dans la boîte · rushes', moi:it?it[3]:''}; }
   if(p[0]==='s'){ const m=SAISON[p[1]]; const it=m&&m.plats[Number(p[2])]; return {t:it?it[0]:id, o:'Saison · '+(m?m.titre:p[1]), moi:it?it[1]:''}; }
   if(p[0]==='a'){ const g=ASTUCES[p[1]]; const it=g&&g[Number(p[2])]; return {t:it?it[0]:id, o:ASTUCES_LABEL[p[1]]||'Astuce', moi:it?it[1]:''}; }
   if(p[0]==='f'){ const w=weeks.find(x=>x.id===p[1]); const it=w&&(w.focus||[])[Number(p[2])]; return {t:it?it.t:id, o:'Focus · '+(w?w.label:p[1]), moi:it?it.d:''}; }
@@ -192,6 +199,8 @@ function ctl(id,extra){
   if(s==='todo'){
     h+=`<select class="p${p||0}" data-prio="${esc(id)}" aria-label="Priorité"><option value="" ${p?'':'selected'}>Priorité ?</option>${Object.keys(PRIO).map(k=>`<option value="${k}" ${k===p?'selected':''}>${PRIO[k]}</option>`).join('')}</select>`;
     h+=`<span class="lbl">tourner le</span><input type="date" data-date="${esc(id)}" value="${esc(r.date||'')}" aria-label="Jour de tournage">`;
+  } else if(s==='tourne'){
+    h+=`<span class="lbl">publier le</span><input type="date" data-date="${esc(id)}" value="${esc(r.date||'')}" aria-label="Jour de publication">`;
   }
   return h+(extra||'')+`</div>`;
 }
@@ -201,8 +210,9 @@ const orEmpty=(h,m)=>h||`<div class="empty">${m||'Tout est trié ici : rien à a
 function nonCount(){ return Object.keys(statuts).filter(id=>statuts[id].st==='non').length; }
 function link(u){ return (u && /^https:\/\//.test(u)) ? `<a href="${esc(u)}" target="_blank" rel="noopener">voir</a>` : ''; }
 function todos(){ return Object.keys(statuts).filter(id=>statuts[id].st==='todo').map(id=>Object.assign({id},meta(id),statuts[id])); }
+function apublier(){ return Object.keys(statuts).filter(id=>statuts[id].st==='tourne').map(id=>Object.assign({id},meta(id),statuts[id])); }
 
-function renderTabs(){ const n=todos().length; $('#tabs').innerHTML=TABS.map(([k,l])=>`<button class="tab" type="button" data-tab="${k}" aria-pressed="${tab===k}">${l}${k==='tourner'&&n?` · ${n}`:''}</button>`).join(''); }
+function renderTabs(){ const n=todos().length; $('#tabs').innerHTML=TABS.map(([k,l])=>`<button class="tab" type="button" data-tab="${k}" aria-pressed="${tab===k}">${l}${k==='tourner'&&n?` · ${n}`:''}${k==='boite'?` · ${TOURNES.montee.length+TOURNES.rushes.length}`:''}</button>`).join(''); }
 
 function renderWeekHeader(){
   if(!current){ $('#week').textContent='Aucun relevé enregistré pour l’instant. Le premier arrive avec la tâche du lundi.'; return; }
@@ -275,6 +285,8 @@ function renderTourner(){
   list.sort((a,b)=>order(a)-order(b)||String(a.date||'9999').localeCompare(String(b.date||'9999'))||String(a.t).localeCompare(String(b.t),'fr'));
   const dated=list.filter(x=>x.date).length, late=list.filter(x=>x.date&&x.date<today).length, nop=list.filter(x=>!x.prio).length;
   let h=`<section class="section"><div class="sec-head"><h2>${list.length?`${list.length} à tourner`:'Rien à tourner pour l’instant'}</h2><div class="sub">${list.length?`${dated} avec un jour fixé${late?`, <span class="late">${late} en retard</span>`:''}${nop?` · ${nop} sans priorité`:''}. Trié par priorité, puis par date.`:'Choisis « À faire » sur une fiche, puis une priorité et un jour : tout se retrouve ici.'}</div></div>`;
+  const pub=apublier(); pub.sort((a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999')));
+  if(pub.length){ h+=`<h3 style="margin:14px 0 8px"><span class="prio p2">Tourné, à publier · ${pub.length}</span></h3><div class="list">${pub.map(x=>`<div class="item s-tourne"><div class="t">${esc(x.t)}</div><div class="when">${x.date?esc(fmtDate(x.date)):'<span class="lbl" style="color:var(--muted)">pas de jour</span>'}</div><div class="o">${esc(x.o||'')}</div>${x.moi?`<div class="d">${esc(x.moi)}</div>`:''}${ctl(x.id,link(x.url))}</div>`).join('')}</div>`; }
   if(list.length){
     const groups=[['1','Cette semaine'],['2','Bientôt'],['3','Plus tard'],['','Sans priorité — choisis-en une']];
     h+=groups.map(([k,label])=>{ const g=list.filter(x=>String(x.prio||'')===k); if(!g.length) return ''; return `<h3 style="margin:14px 0 8px"><span class="prio p${k||0}">${esc(label)}</span></h3><div class="list">${g.map(x=>`<div class="item s-todo"><div class="t">${esc(x.t)}</div><div class="when">${x.date?`<span class="${x.date<today?'late':''}">${esc(fmtDate(x.date))}</span>`:'<span class="lbl" style="color:var(--muted)">pas de jour</span>'}</div><div class="o">${esc(x.o||'')}</div>${x.moi?`<div class="d">${esc(x.moi)}</div>`:''}${ctl(x.id,link(x.url))}</div>`).join('')}</div>`; }).join('');
@@ -285,6 +297,22 @@ function renderTourner(){
   return h;
 }
 
+function renderBoite(){
+  const grp=(key,label,sub)=>{ const g=TOURNES[key]||[]; const rows=g.map((x,i)=>{ const id='b:'+key+':'+i; if(!passFilter(id)) return ''; return `<div class="item s-${st(id)}"><div class="t">${esc(x[0])}</div><div class="when">${esc(x[1])}${x[2]?` · ${esc(x[2])}`:''}</div><div class="d">${esc(x[3])}</div>${ctl(id)}</div>`; }).join(''); return `<section class="section"><div class="sec-head"><h2>${label} · ${g.length}</h2><div class="sub">${sub}</div></div><div class="list">${orEmpty(rows)}</div></section>`; };
+  let h=`<div class="note">Relevé de tes projets CapCut ${esc(TOURNES.releve)}. « Jamais retrouvé publié » veut dire : absent de TikTok depuis 2023, d’Instagram sur 180 jours et de YouTube ; une sortie plus ancienne sur Instagram reste possible, dis-le-moi et je corrige.</div>`;
+  h+=grp('montee','Montées, prêtes à publier','Le montage est fini. Mets « Tourné, à publier » et un jour : ça part dans ton calendrier.');
+  h+=grp('rushes','Rushes à monter','Tourné, jamais monté. Classé du plus récent au plus ancien.');
+  if(TOURNES.publies_recemment&&TOURNES.publies_recemment.length){ h+=`<section class="section"><div class="sec-head"><h2>Sorties ces jours-ci</h2></div><div class="list">${TOURNES.publies_recemment.map(x=>`<div class="item s-fait"><div class="t">${esc(x[0])}</div><div class="when">${esc(x[1])}</div><div class="d">${esc(x[2])}</div></div>`).join('')}</div></section>`; }
+  if(TOURNES.epingles){ const e=TOURNES.epingles; h+=`<section class="section"><div class="sec-head"><h2>Tes épinglés</h2><div class="sub">Relevé : ${esc(e.releve)}.</div></div><div class="grid"><article class="card"><h3>Instagram</h3><div class="d">${e.instagram.map(esc).join('<br>')}</div></article><article class="card"><h3>TikTok</h3><div class="d">${e.tiktok.map(esc).join('<br>')}</div></article></div></section>`; }
+  return h;
+}
+function renderReposts(){
+  const order={ok:0,angle:1,tiktok:2,mesurer:3,attendre:4,non:5};
+  const list=REPOSTS.slice().sort((a,b)=>(order[a.verdict]??9)-(order[b.verdict]??9));
+  const cards=list.map(x=>{ const id='r:'+x.t; if(!passFilter(id)) return ''; const v=VERDICT[x.verdict]||['n',x.verdict]; return `<article class="card s-${st(id)}"><div class="row"><h3>${esc(x.t)}</h3><span class="tag ${v[0]}">${esc(v[1])}</span></div><div class="tags"><span class="tag n">${esc(REGION_LABEL[x.r]||x.r||'')}</span></div><div class="src">Passages : <b>${esc(x.passages)}</b></div><div class="src">Quand : <b>${esc(x.q)}</b></div><div class="moi"><b>Ce que ça donne</b>${esc(x.a)}</div>${ctl(id)}</article>`; }).join('');
+  return `<section class="section"><div class="sec-head"><h2>Ta liste de reposts, passée à la règle des 24 mois</h2><div class="sub">Dates et vues : TikTok (relevé du 22 nov. 2026) et Instagram quand on les a. Règle : jamais à l’identique avant 24 mois, jamais une troisième année d’affilée ; un repost TikTok de la vidéo d’origine reste possible en test ; sur Instagram il faut un angle neuf.</div></div><div class="grid">${orEmpty(cards)}</div></section>`;
+}
+
 function renderArchives(){
   if(!weeks.length) return `<div class="empty">Les semaines passées s’empileront ici, une par relevé du lundi.</div>`;
   return `<section class="section"><div class="sec-head"><h2>Semaines passées</h2><div class="sub">Clique une semaine pour l’afficher dans l’onglet « Cette semaine ».</div></div><div class="arch">${weeks.map(w=>`<button type="button" data-week="${esc(w.id)}" aria-pressed="${current&&current.id===w.id}"><b>${esc(w.label||w.id)}</b><div class="src">relevé le ${esc(w.releve||'')} · ${(w.viral||[]).length} vidéos repérées · ${(w.focus||[]).length} à tourner</div></button>`).join('')}</div></section>`;
@@ -293,8 +321,8 @@ function renderArchives(){
 function render(){
   renderTabs(); renderWeekHeader();
   { const o=$('#fStatus').querySelector('option[value="non"]'); const n=nonCount(); if(o) o.textContent='Pas pour moi'+(n?` (${n} retiré${n>1?'s':''})`:''); }
-  $('#intro').textContent={semaine:'Ce qui a percé récemment, avec la source et le chiffre, puis ta façon de le faire.',tourner:'Tout ce que tu as coché « À faire », par priorité : ce qu’il y a à tourner, et quand.',saison:'Ce que le calendrier et les étals demandent maintenant, et le mois d’après pour anticiper.',classiques:'Les plats que tout le monde recherche, croisés avec ce que tu as déjà publié. Choisis un coin du monde.',astuces:'Les formats courts qui font enregistrer, selon la saison.',archives:'Les relevés précédents.'}[tab];
-  $('#content').innerHTML={semaine:renderSemaine,tourner:renderTourner,saison:renderSaison,classiques:renderClassiques,astuces:renderAstuces,archives:renderArchives}[tab]();
+  $('#intro').textContent={semaine:'Ce qui a percé récemment, avec la source et le chiffre, puis ta façon de le faire.',tourner:'Tout ce que tu as coché « À faire », par priorité : ce qu’il y a à tourner, et quand. En haut, ce qui est tourné et attend sa publication.',boite:'Ce que ton Mac dit : les recettes déjà tournées (montées ou en rushes) et jamais sorties, tes publications des derniers jours, tes épinglés.',reposts:'Les recettes que tu veux reposter, une par une : passages, règle, verdict, et ce que ça donne.',saison:'Ce que le calendrier et les étals demandent maintenant, et le mois d’après pour anticiper.',classiques:'Les plats que tout le monde recherche, croisés avec ce que tu as déjà publié. Choisis un coin du monde.',astuces:'Les formats courts qui font enregistrer, selon la saison.',archives:'Les relevés précédents.'}[tab];
+  $('#content').innerHTML={semaine:renderSemaine,tourner:renderTourner,boite:renderBoite,reposts:renderReposts,saison:renderSaison,classiques:renderClassiques,astuces:renderAstuces,archives:renderArchives}[tab]();
 }
 
 async function copyText(txt){
@@ -311,6 +339,7 @@ async function saveLine(id){
   statuts[id]=r; render();
   if(r.st==='todo'&&!r.prio) toast('Et la priorité ?');
   if(r.st==='non') toast('Retiré de la page (filtre « Pas pour moi » pour le revoir)');
+  if(r.st==='tourne'&&!r.date) toast('Un jour de publication ?');
   if(db&&canWrite){ try{ await db.collection('statuts').doc(id.replace(/\//g,'_')).set(Object.assign({id,ts:new Date().toISOString()},r)); if(r.st!=='non'&&(r.prio||r.st!=='todo')) toast('Enregistré'); }catch(err){ toast('Pas enregistré : '+(err&&err.code||'erreur')); } }
   else toast('Gardé sur cette page seulement');
 }

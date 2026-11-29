@@ -7,7 +7,7 @@ Veille de CookWithBash, complétée chaque jour : ce qui a percé sur les résea
 ```
 radar-recettes/
   page/template.html          la page, avec des emplacements __SAISON__, __DATES__, __CLASSIQUES__, __ASTUCES__, __SEMAINES__
-  data/catalogues/            saison.json, dates.json, classiques.json, astuces.json (référence, modifiée à la main)
+  data/catalogues/            saison.json, dates.json, classiques.json, astuces.json, reposts.json (sa liste de reposts passée à la règle), tournes.json (ce qui est déjà tourné : projets CapCut du Mac)
   data/semaines/AAAA-Wnn.json une semaine = un fichier (semaine ISO, lundi = start)
   scripts/semaine.py          id | new | check  (identifiant ISO, squelette, vérification de structure)
   scripts/build_page.py       assemble dist/radar-recettes.html à partir du template, des catalogues et des semaines
@@ -22,7 +22,7 @@ radar-recettes/
 La page publiée (https://claude.ai/artifact/ByEUqfxkt9FGEdzhYZo7ku) déclare les capacités `db` et `user` :
 
 - collection `radar` : un document par semaine, mêmes champs que les fichiers de `data/semaines/`. Quand la base répond, elle remplace les semaines embarquées dans la page.
-- collection `statuts` : les choix d'Ilyes, un doc par ligne : `id`, `st` (`todo` / `fait` / `non` / vide), `prio` (`1` cette semaine, `2` bientôt, `3` plus tard, vide), `date` (jour de tournage AAAA-MM-JJ ou vide), `t` (titre), `o` (origine), `url`, `moi`, `ts`. L'onglet « À tourner » de la page les regroupe par priorité puis par date.
+- collection `statuts` : les choix d'Ilyes, un doc par ligne : `id`, `st` (`todo` à faire / `tourne` tourné, à publier / `fait` publié / `non` / vide), `prio` (`1` cette semaine, `2` bientôt, `3` plus tard, vide), `date` (jour de tournage AAAA-MM-JJ ou vide), `t` (titre), `o` (origine), `url`, `moi`, `ts`. L'onglet « À tourner » de la page les regroupe par priorité puis par date.
 
 Les semaines embarquées par `build_page.py` sont donc un secours (page lisible même sans base) et une sauvegarde versionnée. Pour qu'une nouvelle semaine apparaisse sur la page publiée sans republier, écrire le document dans la collection `radar` (outil `ArtifactData` côté claude.ai, ou la tâche planifiée « Radar recettes du lundi », 9 h 52 Paris).
 
@@ -38,7 +38,15 @@ Les semaines embarquées par `build_page.py` sont donc un secours (page lisible 
 }
 ```
 
-Identifiants de ligne utilisés par les statuts : `v:<id>` pour un viral, `f:<semaine>:<index>` pour un focus, `s:<mois>:<index>` saison, `c:<titre>` classique, `a:<hiver|ete|bases|frigo>:<index>` astuce.
+Identifiants de ligne utilisés par les statuts : `v:<id>` pour un viral, `f:<semaine>:<index>` pour un focus, `s:<mois>:<index>` saison, `c:<titre>` classique, `a:<hiver|ete|bases|frigo>:<index>` astuce, `r:<titre>` repost, `b:<montee|rushes>:<index>` ligne « Dans la boîte ».
+
+## Ce qui est déjà tourné (`tournes.json`)
+
+Relevé des projets CapCut du Mac d'Ilyes (`~/Movies/CapCut/User Data/Projects/com.lveditor.draft`, lecture seule, via le Mac lié), croisé avec l'historique de publication : une timeline de 60 à 140 s = montage fini ; plusieurs minutes = rushes ou dérush. `montee` (prêtes à publier), `rushes` (à monter), `publies_recemment`, `epingles` (Instagram et TikTok). À refaire quand Ilyes le demande (« regarde mon cloud ») ou une fois par mois : les dates viennent de `draft_info.json` (tm_draft_modified) de chaque projet.
+
+## Reposts (`reposts.json`)
+
+Sa liste, une entrée par recette : `t`, `orig`, `passages` (dates et vues relevées), `verdict` (`ok`, `tiktok` = repost TikTok seulement, `angle` = seulement avec un angle neuf, `attendre`, `mesurer`, `non`), `q` (quand), `r` (coin du monde), `a` (ce que ça donne). Le verdict applique la règle des 24 mois et des trois années d'affilée ; il se met à jour quand une recette sort.
 
 ## Calendrier Apple
 

@@ -25,4 +25,5 @@ Objectif : compléter le document de la semaine en cours (`radar-recettes/data/s
 
 - Catalogues (`saison.json`, `classiques.json`, `astuces.json`, `dates.json`) : les mettre à jour quand Ilyes publie une recette (champ `fait` d'un classique, passage de « libre » à « bloqué ») ou quand une date approche ; une modification de catalogue demande un `build_page.py` et une republication de la page.
 - Ne jamais inventer de vues, de date ou de compte. Une vidéo dont on n'a lu que la légende est signalée comme telle.
-- Les statuts cochés par Ilyes sur la page (collection `statuts` de la base) priment : ne pas reproposer un « pas pour moi » ; un « À faire » priorité 1 sans jour fixé est le premier focus de la semaine.
+- Les statuts cochés par Ilyes sur la page (collection `statuts` de la base) priment : ne pas reproposer un « pas pour moi » ; un « À faire » priorité 1 sans jour fixé est le premier focus de la semaine ; un « Tourné, à publier » est à rappeler dans le bilan tant qu'il n'a pas de jour.
+- Quand une recette de `tournes.json` ou de `reposts.json` sort (vue sur son profil), la déplacer dans `publies_recemment` / mettre à jour `passages` et `verdict`, puis `build_page.py` et republier.

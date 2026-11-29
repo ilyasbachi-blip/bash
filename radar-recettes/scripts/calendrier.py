@@ -8,7 +8,8 @@ document par fichier). Chaque document : id, st, prio, date (AAAA-MM-JJ), t,
 o, url, moi, ts.
 
 Sortie : un calendrier iCalendar avec un événement « journée entière » par
-ligne « À faire » qui a un jour de tournage. Les lignes sans jour sont listées
+ligne « À faire » qui a un jour de tournage, et par ligne « Tourné, à publier »
+qui a un jour de publication (préfixe « Publier : »). Les lignes sans jour sont listées
 sur la sortie standard pour mémoire, mais pas dans le calendrier (Apple
 Calendrier n'affiche pas les tâches d'un abonnement).
 
@@ -83,7 +84,7 @@ def uid(doc_id: str) -> str:
 
 def build(docs: list[dict]) -> tuple[str, list[dict], list[dict]]:
     now = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    todo = [d for d in docs if d.get("st") == "todo"]
+    todo = [d for d in docs if d.get("st") in ("todo", "tourne")]
     dated = [d for d in todo if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d.get("date", "")))]
     undated = [d for d in todo if d not in dated]
     dated.sort(key=lambda d: (d["date"], str(d.get("prio") or "9"), str(d.get("t", ""))))
@@ -103,7 +104,8 @@ def build(docs: list[dict]) -> tuple[str, list[dict], list[dict]]:
         day = date.fromisoformat(d["date"])
         prio = str(d.get("prio") or "")
         title = str(d.get("t") or d["id"])
-        summary = f"🎬 {title}" + (f" ({PRIO_LABEL[prio].split(' · ')[0]})" if prio in PRIO_LABEL else "")
+        icon = "📤 Publier :" if d.get("st") == "tourne" else "🎬"
+        summary = f"{icon} {title}" + (f" ({PRIO_LABEL[prio].split(' · ')[0]})" if prio in PRIO_LABEL and d.get("st") == "todo" else "")
         desc_parts = [p for p in (d.get("o"), d.get("moi"), PRIO_LABEL.get(prio)) if p]
         lines += [
             "BEGIN:VEVENT",

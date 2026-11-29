@@ -46,7 +46,7 @@ def main() -> int:
     args = ap.parse_args()
 
     html = TEMPLATE.read_text(encoding="utf-8")
-    for name in ("saison", "dates", "classiques", "astuces"):
+    for name in ("saison", "dates", "classiques", "astuces", "reposts", "tournes"):
         data = json.loads((CATALOGUES / f"{name}.json").read_text(encoding="utf-8"))
         placeholder = f"__{name.upper()}__"
         if placeholder not in html:

@@ -1,9 +1,9 @@
 [
   {
     "t": "Mafé",
-    "fait": "jamais",
+    "fait": "tourné (rushes de mai 2025, repris mai 2026), jamais publié",
     "ok": true,
-    "q": "maintenant",
+    "q": "à monter maintenant",
     "a": "« Mes amis sénégalais, maliens : vous le faites comment ? » Le modèle du dibi (340 k TikTok, 1,2 K followers). 5 % de ton audience TikTok est au Sénégal.",
     "r": "afrique",
     "e": true
@@ -19,9 +19,9 @@
   },
   {
     "t": "Butter chicken",
-    "fait": "nov. 2024 (320 k) · févr. 2024 (3,3 M)",
+    "fait": "févr. 2024 (3,3 M) · nov. 2024 (320 k) · rushes du 6 nov. 2026 à monter",
     "ok": true,
-    "q": "maintenant",
+    "q": "à monter maintenant",
     "a": "24 mois passés. Angle : le beurre fumé, ou la version « sans crème ».",
     "r": "asie",
     "e": true
@@ -78,17 +78,17 @@
   },
   {
     "t": "Mango sticky rice",
-    "fait": "jamais",
+    "fait": "monté en avril 2026 (94 s), jamais publié",
     "ok": true,
-    "q": "été (ou janv., mangues d’importation)",
+    "q": "janvier « soleil » ou été : le montage est prêt",
     "a": "Le dessert thaï le plus viral depuis 2024. À garder pour l’été, ou une parenthèse « soleil en janvier ».",
     "r": "asie"
   },
   {
     "t": "Falafels",
-    "fait": "jamais",
+    "fait": "monté en avril 2026 (68 s), jamais publié",
     "ok": true,
-    "q": "maintenant",
+    "q": "maintenant : le montage est prêt",
     "a": "Pois chiches crus, pas en boîte : la raison pour laquelle les tiens ne tiennent pas.",
     "r": "orient"
   },
@@ -111,9 +111,9 @@
   },
   {
     "t": "Lasagnes",
-    "fait": "tournées le 8 nov. (bœuf effiloché)",
+    "fait": "tournées le 8 nov. 2026, rushes du 11 nov. à monter",
     "ok": true,
-    "q": "à sortir",
+    "q": "à monter",
     "a": "Des lasagnes sans viande hachée.",
     "r": "europe",
     "e": true
@@ -137,9 +137,9 @@
   },
   {
     "t": "Couscous",
-    "fait": "oct. 2025 (248 k) · févr. 2024 (3 M)",
+    "fait": "oct. 2025 (248 k) · févr. 2024 (3 M) · format long « Couscous Hien » en montage (28 nov.)",
     "ok": false,
-    "q": "pas avant oct. 2027",
+    "q": "recette courte : pas avant oct. 2027 ; le format long YouTube passe",
     "a": "Sauf un autre plat : couscous au poisson, ou couscous d’hiver aux légumes racines.",
     "r": "maghreb"
   },
@@ -212,9 +212,9 @@
   },
   {
     "t": "Joue de bœuf fondante",
-    "fait": "tournée le 23 oct. 2026, pas encore publiée",
+    "fait": "tournée le 23 oct. 2026, dérushée le 6 nov., pas encore montée",
     "ok": true,
-    "q": "à sortir maintenant",
+    "q": "à monter cette semaine",
     "r": "france",
     "e": true,
     "a": "Tu l’as enregistrée trois fois (Loubna, Chesterfoodies « Les mijotés de grand-mère ép. 1 », Whoogys confite). Braisée sans vin : bouillon, concentré de tomate, jus réduit, purée maison. Hook : « la viande la moins chère chez le boucher, et la plus fondante »."
@@ -248,12 +248,12 @@
   },
   {
     "t": "Jollof rice",
-    "fait": "jamais",
-    "ok": true,
-    "q": "maintenant",
+    "fait": "18 juil. 2026 (378 k TikTok)",
+    "ok": false,
+    "q": "pas avant juil. 2028",
     "r": "afrique",
     "e": true,
-    "a": "Le riz le plus disputé d’Afrique de l’Ouest (Sénégal, Nigeria, Ghana). Ta version : au four avec les cuisses de poulet, comme Kikifoodies. Le débat en commentaires est garanti."
+    "a": "Déjà fait cet été. Les autres riz d’Afrique de l’Ouest restent libres : thiéboudiène, riz gras."
   },
   {
     "t": "Attiéké au poisson braisé",
@@ -293,12 +293,12 @@
   },
   {
     "t": "Panuozzo",
-    "fait": "jamais",
-    "ok": true,
-    "q": "maintenant",
+    "fait": "22 août 2026 (436 k TikTok)",
+    "ok": false,
+    "q": "pas avant août 2028",
     "r": "europe",
     "e": true,
-    "a": "Le sandwich de pâte à pizza de Naples. Deux versions enregistrées plus le sandwich Trisapori : reprends ta pâte à pizza de juillet 2024."
+    "a": "Déjà fait cet été ; tu as marqué « fait ». Variante possible : le panuozzo au bœuf effiloché, autre plat."
   },
   {
     "t": "Mille-feuille de pommes de terre",
