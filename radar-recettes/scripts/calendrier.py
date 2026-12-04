@@ -4,8 +4,10 @@
 Entrée : un export de la collection « statuts » de la page publiée (outil
 ArtifactData, action list, out_dir) — un fichier JSON (liste de documents, ou
 objet avec une clé "docs"/"documents"), ou un dossier de fichiers JSON (un
-document par fichier). Chaque document : id, st, prio, date (AAAA-MM-JJ), t,
-o, url, moi, ts.
+document par fichier, sous-dossiers compris : on peut y mettre l'export de
+« statuts » du Radar et celui de « decisions » de la page « Je refais ou pas »,
+le ts le plus récent gagne pour un même id). Chaque document : id, st, prio,
+date (AAAA-MM-JJ), t, o, url, moi, ts. Plusieurs sources possibles.
 
 Sortie : un calendrier iCalendar avec un événement « journée entière » par
 ligne « À faire » qui a un jour de tournage, et par ligne « Tourné, à publier »
@@ -13,7 +15,7 @@ qui a un jour de publication (préfixe « Publier : »). Les lignes sans jour so
 sur la sortie standard pour mémoire, mais pas dans le calendrier (Apple
 Calendrier n'affiche pas les tâches d'un abonnement).
 
-    python3 scripts/calendrier.py <export.json | dossier/> [--out dist/a-tourner.ics]
+    python3 scripts/calendrier.py <export.json | dossier/> [...] [--out dist/a-tourner.ics]
 
 Apple Calendrier (iPhone : Réglages → Apps → Calendrier → Comptes → Autre →
 « Ajouter un cal. avec abonnement » ; Mac : Fichier → Nouvel abonnement) lit
@@ -34,7 +36,7 @@ PRIO_ICAL = {"1": "1", "2": "5", "3": "9"}  # PRIORITY iCalendar : 1 haute, 5 mo
 
 
 def load_docs(src: Path) -> list[dict]:
-    paths = sorted(src.glob("*.json")) if src.is_dir() else [src]
+    paths = sorted(src.rglob("*.json")) if src.is_dir() else [src]
     docs: list[dict] = []
     for p in paths:
         raw = json.loads(p.read_text(encoding="utf-8"))
@@ -128,14 +130,21 @@ def build(docs: list[dict]) -> tuple[str, list[dict], list[dict]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("source", help="export JSON de la collection statuts, ou dossier de documents")
+    ap.add_argument("source", nargs="+", help="export(s) JSON (statuts, decisions), fichiers ou dossiers")
     ap.add_argument("--out", default=str(OUT))
     args = ap.parse_args()
-    src = Path(args.source)
-    if not src.exists():
-        print(f"introuvable : {src}", file=sys.stderr)
-        return 1
-    docs = load_docs(src)
+    docs: list[dict] = []
+    for s in args.source:
+        src = Path(s)
+        if not src.exists():
+            print(f"introuvable : {src}", file=sys.stderr)
+            return 1
+        docs += load_docs(src)
+    byid: dict[str, dict] = {}
+    for d in docs:
+        if d["id"] not in byid or str(d.get("ts", "")) >= str(byid[d["id"]].get("ts", "")):
+            byid[d["id"]] = d
+    docs = list(byid.values())
     text, dated, undated = build(docs)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -21,6 +21,7 @@ Dépôt d'Ilyes Bachi (CookWithBash) : créateur culinaire français, cuisine al
 
 - Page Radar publiée : https://claude.ai/artifact/ByEUqfxkt9FGEdzhYZo7ku (sa base contient les semaines et les statuts cochés par Ilyes : À faire + priorité + jour de tournage).
 - Calendrier des tournages (abonnement Apple Calendrier) : `radar-recettes/dist/a-tourner.ics`, régénéré par `radar-recettes/scripts/calendrier.py` depuis les statuts ; quand Ilyes dit « mets à jour mon calendrier », c'est cette procédure (README du radar).
+- Page « Je refais ou pas » (46 idées virales de fin d'année + ses trouvailles, décisions dans sa collection `decisions`, recopiées dans les `statuts` du Radar à chaque passage) : https://claude.ai/artifact/WwsUZEetQF3K5XhqsvER6p — source dans `radar-recettes/refais/`.
 - Liste virale du lundi : https://claude.ai/artifact/DQXpBfbUh6DLe7yNoMmVaF
 - Banque d'idées : https://claude.ai/artifact/XYhgKE3jiWiyYbTeHkD2zm
 - Base publications & suivi éditorial (Google Sheet) : https://docs.google.com/spreadsheets/d/11Zy8prS_eFCba4k7-R41zxKK0LurBrQuFRrIiOxPRSI/edit
