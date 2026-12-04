@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Les 46 idées « fin d'année » (doc du 2–3 déc. 2026) pour la page « Je refais ou pas »
+"""Les 48 idées « fin d'année » (doc du 2–3 déc. 2026) pour la page « Je refais ou pas »
 (https://claude.ai/artifact/WwsUZEetQF3K5XhqsvER6p). Construction : python3 refais/build.py → dist/je-refais-ou-pas.html,
 puis republication de la page avec l'outil Artifact (url ci-dessus, sans capabilities ni icon).
 Champs : n, g (groupe), id (identifiant partagé avec le Radar : v:<viral>, b:rushes:<i>, r:<repost>, fa:<n>),
@@ -178,6 +178,14 @@ add(45,"H","b:rushes:4","Gratin dauphinois (rushes de mai 2025)","Preuve : le gr
 add(46,"H","b:rushes:3","Mafé (rushes de mai 2025)","Ton pilier Afrique de l'Ouest","—","—","",
     "17 minutes, tourné depuis un an et demi, jamais publié.",
     "Le mafé de bœuf à la pâte d'arachide : à monter, c'est la nouveauté « monde » de janvier.","",True)
+
+# Ajouts d'Ilyes (4 déc., 1 h 30) : relevé TikTok recherche + grille Instagram du 4 déc.
+add(47,"E","fa:47","Le crispy kebab wrap","@charlie.ma.vie · Instagram (France)","1,5 M","28 sept.","https://www.instagram.com/reel/Dd1lfMBsAmP/",
+    "« CRISPY kebab wrap, testé & validé, ce truc est exceptionnel » : tortillas tartinées de viande hachée épicée, roulées, coupées en tronçons et cuites au four jusqu'à croustiller. 20,3 K seulement sur TikTok (21 sept.) ; même mécanique chez @alexcookjoy (161,2 K) et @saynigkitchen (106,9 K, « viral chicken tortilla kebabs »).",
+    "Le kebab wrap croustillant à la kefta : tortilla ou msemen fin, kefta de bœuf aux épices, roulé serré, coupé en tronçons, four bien chaud, sauce blanche à l'ail maison. Hook : « Le kebab qui croustille, sans broche et sans friteuse. »","Trouvaille d'Ilyes.")
+add(48,"D","fa:48","Le kumpir, la pomme de terre géante d'Istanbul","@busezeynep · TikTok (Turquie) · @filizkumpir 1,8 M (2 janv. 2026)","2,6 M","23 janv. 2023","https://www.tiktok.com/@busezeynep/video/7191863454762847494",
+    "Chair écrasée au beurre et au fromage dans la peau, puis garnie (kısır, maïs, olives, chou rouge, saucisse). Énorme en Turquie ; en recette française c'est encore petit : @madameyasscomedie 42,7 K, @ammey.food 17,9 K (recherche TikTok du 4 déc.). La place est libre.",
+    "Le kumpir à l'algérienne : grosse pomme de terre au four, écrasée au beurre et au fromage dans la peau, garnie de kefta, hmiss, olives, maïs, harissa-mayo. Filmé comme au stand d'Ortaköy : la spatule qui écrase, les garnitures en pluie. Hook : « La pomme de terre qu'on mange à Istanbul, je la fais à ma façon. »","Idée d'Ilyes.")
 
 if __name__ == "__main__":
     ids = [x["id"] for x in I]

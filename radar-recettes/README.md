@@ -14,7 +14,7 @@ radar-recettes/
   scripts/calendrier.py       construit dist/a-tourner.ics (calendrier Apple) à partir d'un export de la collection statuts
   dist/radar-recettes.html    la page construite (à republier sur claude.ai)
   dist/a-tourner.ics          le calendrier des tournages « À faire » avec un jour (abonnement Apple Calendrier)
-  refais/                     la page « Je refais ou pas » (template.html, data.py = les 46 idées de fin d'année, build.py → dist/je-refais-ou-pas.html)
+  refais/                     la page « Je refais ou pas » (template.html, data.py = les 48 idées de fin d'année, build.py → dist/je-refais-ou-pas.html)
   analyse/                    scripts d'analyse des comptes (Instagram, TikTok, YouTube) ; leurs données restent hors git
 ```
 
@@ -51,7 +51,7 @@ Sa liste, une entrée par recette : `t`, `orig`, `passages` (dates et vues relev
 
 ## Page « Je refais ou pas » (`refais/`)
 
-Page à part (https://claude.ai/artifact/WwsUZEetQF3K5XhqsvER6p, capacités `db` et `user`) : les 46 idées virales de fin d'année 2026 (doc du projet « Recettes virales fin d'année »), groupes A–H, et un formulaire « Je suis tombé sur un truc » pour ses propres trouvailles. Ses choix vont dans la collection `decisions` de cette page, un doc par ligne, **mêmes champs que `statuts`** (`id`, `st` = `todo`/`non`/vide, `prio`, `date`, `t`, `o`, `url`, `moi`, `ts`, plus `perso: true` pour une trouvaille, id `moi:<horodatage>`). Les ids des idées sont ceux du Radar quand la ligne y existe (`v:etoile-camembert`, `b:rushes:9`, `r:La3dess (soupe de lentilles)`…), sinon `fa:<n>`.
+Page à part (https://claude.ai/artifact/WwsUZEetQF3K5XhqsvER6p, capacités `db` et `user`) : les 48 idées virales de fin d'année 2026 (doc du projet « Recettes virales fin d'année »), groupes A–H, et un formulaire « Je suis tombé sur un truc » pour ses propres trouvailles. Ses choix vont dans la collection `decisions` de cette page, un doc par ligne, **mêmes champs que `statuts`** (`id`, `st` = `todo`/`non`/vide, `prio`, `date`, `t`, `o`, `url`, `moi`, `ts`, plus `perso: true` pour une trouvaille, id `moi:<horodatage>`). Les ids des idées sont ceux du Radar quand la ligne y existe (`v:etoile-camembert`, `b:rushes:9`, `r:La3dess (soupe de lentilles)`…), sinon `fa:<n>`.
 
 Pour que ces choix arrivent dans l'onglet « À tourner » du Radar et dans le calendrier : exporter `decisions` (ArtifactData, action `list`, `out_dir`, url de cette page), puis pour chaque doc dont le `ts` est plus récent que le doc `statuts` de même id (ou absent), l'écrire tel quel dans `statuts` du Radar (ArtifactData `set`, même id). `calendrier.py` accepte aussi directement un dossier qui contient les deux exports (le plus récent `ts` gagne). Reconstruction de la page : `python3 refais/build.py`, puis republier `dist/je-refais-ou-pas.html` sur la même url (sans `capabilities` ni `icon`).
 
