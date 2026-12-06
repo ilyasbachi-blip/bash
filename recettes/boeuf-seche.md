@@ -24,7 +24,8 @@ machine sous vide pour la fin.
 2. Frotte la moitié des épices sur la viande **avant le sel** (elles accrochent mieux).
 3. **Croûte de sel, au frigo** : un lit de gros sel, la viande, puis recouvre entièrement et tasse.
    Durée : **1 h par 100 g** (1 kg → 10 h ; 1,2 kg → 12 h).
-4. Sors la viande, retire tout le sel et essuie, **sans rincer**.
+4. Sors la viande, retire tout le sel à la main. **Pas de trempage** (salage court = rien à rattraper).
+   Option : rinçage express de quelques secondes sous l'eau froide, puis séchage soigneux au papier.
    Vaporise un peu de vinaigre, colle le reste des épices.
 5. Roule serré dans le torchon, ficelle et suspends :
    cave à vin à 12 °C et 70–75 % d'humidité avec un léger courant d'air, ou frigo sur grille.
@@ -42,6 +43,25 @@ machine sous vide pour la fin.
   cœur collant : on ne consomme pas.
 - Sel nitrité éventuel : dose de l'étiquette uniquement.
 - Pas de vin ni d'alcool.
+
+## Ajustement d'une fournée à l'autre
+
+Noter le poids et le temps de sel. Trop salé → baisser (ex. 50 min / 100 g). Pas assez → monter un peu.
+
+## Points clés à dire à la caméra
+
+1. Accroche : bœuf séché maison, sans four ni déshydrateur, juste du sel, des épices et du temps.
+2. Lien avec le guedid (souvenirs personnels).
+3. Le morceau : rond de gîte, maigre et régulier ; boucher halal.
+4. Les épices avant le sel : elles accrochent mieux.
+5. La croûte de sel, méthode traditionnelle : 1 h par 100 g (calcul à l'écran).
+6. Le débat dessaler ou pas : pas de trempage avec un salage court ; question en commentaire.
+7. Sécher lentement : 12 °C et un peu d'humidité, sinon croûte et cœur humide.
+8. La balance décide : 1 kg → 650 g.
+9. Le résultat : tranches de 1 mm, texture.
+10. Tranches sous vide pour en garder.
+11. Sécurité : fleur blanche normale ; moisissure colorée ou mauvaise odeur, on jette ; pas d'alcool.
+12. Appel aux commentaires.
 
 ## Plans à filmer
 
