@@ -84,7 +84,7 @@ des tranches · dégustation.
   2 c. à soupe de piment rouge doux (ou 1 c. à soupe s'il est fort). Pas de carvi (non disponible).
   Base commune des recettes trouvées : sel, ail, coriandre ; selon les familles : carvi, cumin, piment, vinaigre.
 - Pièce B (890 g) – façon bresaola : 4 c. à soupe de mélange 5 baies (à la place du poivre noir), pas de genièvre (non disponible),
-  4 feuilles de laurier et 3 clous de girofle maximum (moulus fin), 4 c. à soupe de romarin sec,
+  pas de laurier (non disponible), 3 clous de girofle maximum (moulus fin), 4 c. à soupe de romarin sec,
   3 c. à soupe de thym sec, 2 c. à soupe d'ail en poudre. Baies roses : même famille que cajou et pistache (à signaler).
   Le cahier des charges IGP ne fixe pas de liste d'épices (sel, épices, plantes aromatiques ; vin facultatif : exclu ici).
 - Le surplus se garde en bocal pour cuisiner.
