@@ -72,6 +72,7 @@ des tranches · dégustation.
 ## Fournée n°1 (démarrée le 07/12/2026)
 
 - Pièce entière : 1 826 g, environ 15 cm d'épaisseur : trop épaisse, coupée en 2 dans le sens des fibres, angles arrondis
-- Pièce A : 830 g · sel 8 h 20 · fin à 540 g (souple, 65 %) ou 498 g (ferme, 60 %)
+- Pièce A : 830 g · au sel à 1 h 25 le 07/12 → sortie 9 h 45 · sel 8 h 20 · fin à 540 g (souple, 65 %) ou 498 g (ferme, 60 %)
 - Pièce B : 890 g · sel 8 h 55 · fin à 579 g (souple, 65 %) ou 534 g (ferme, 60 %)
-- Heure de mise au sel : à noter · Heures de sortie réelles : à noter · Résultat au goût : à noter
+- Pièce B : heure de mise au sel à noter (sortie = mise au sel + 8 h 55)
+- Salaison au frigo · Heures de sortie réelles : à noter · Résultat au goût : à noter
