@@ -3,9 +3,10 @@
 4 souris d'agneau halal · gratin pour 6 · four 150-160 °C pour les deux · environ 3 h 15 le jour J · chermoula la veille
 
 ## Ingrédients
-- Chermoula : 1 botte de coriandre, ½ botte de persil plat, 6 gousses d'ail, 2 c. à café de cumin,
-  2 c. à café de paprika doux, 1 c. à café de curcuma, 1 c. à café de gingembre moulu,
-  ½ à 1 c. à café de piment ou de harissa, jus d'1 citron, 6 à 8 c. à soupe d'huile d'olive, sel, poivre
+- Chermoula (version consensus des sources marocaines et algériennes) : 1 grosse botte de coriandre, ½ botte de persil plat,
+  4 à 6 gousses d'ail, gros sel, 1 à 2 c. à soupe de paprika doux, 1 à 2 c. à café de cumin,
+  une petite pointe de piment fort ou de harissa, jus d'1 citron (presse-agrumes du Magimix), 6 à 8 c. à soupe d'huile d'olive.
+  Pas de curcuma ni de gingembre (absents des sources maghrébines trouvées).
 - Souris : 4 souris d'agneau halal, 3 oignons, 30 à 40 cl de bouillon halal (une petite louche par papillote),
   (option) 2 tomates, (option) 1 c. à soupe de miel, 1 citron pour le zeste
 - Gratin : 1,5 kg de pommes de terre (Charlotte, Monalisa, Amandine), 50 cl de crème entière liquide 30 %,
@@ -13,7 +14,7 @@
 - Matériel : papier cuisson, papier aluminium, un grand plat à four, (au cas où) ficelle de cuisine
 
 ## La veille
-1. Chermoula au Magimix : herbes, ail, épices, citron, huile, sel, poivre. Mixer par à-coups : une pâte avec encore de petits morceaux, pas une purée lisse. Goûter, ajuster le sel.
+1. Chermoula au Magimix : presser le citron au presse-agrumes. Mixer d'abord l'ail avec le gros sel (comme au mortier), puis ajouter les herbes, les épices, le citron et l'huile. Mixer par à-coups : une pâte avec encore de petits morceaux, pas une purée lisse. Goûter, ajuster le sel. Repos 15-20 min avant usage.
 2. Mettre 3 à 4 c. à soupe de côté au frigo, dans un pot fermé, avant de toucher la viande.
 3. Sécher les souris, faire 2 ou 3 petites entailles, les enrober de chermoula, frigo toute la nuit.
 
@@ -56,10 +57,11 @@
 - Variante : « La marinade verte du Maghreb, la papillote, et un gratin qui fond : tout le travail long, c'est le Magimix qui le fait. »
 
 ### Les moments Magimix (insister)
-1. Chermoula : tout dans le bol en une fois, mixé par à-coups pour garder de la texture. Gros plan sur le vert.
-2. Oignons : émincés réguliers, ils fondent en même temps et font la base du jus.
-3. Pommes de terre (le plus fort) : 1,5 kg tranchés à la même épaisseur. Message : même épaisseur = cuisson régulière, pas de tranches crues à côté de tranches en purée. Montrer le temps réel et une pile de tranches.
-4. Si la notice le permet : la sauce mixée, oignons + jus, onctueuse sans farine.
+1. Citron pressé au presse-agrumes du Magimix.
+2. Chermoula : « Les puristes pilent l'ail au gros sel au mortier ; moi je le fais au Magimix, par à-coups, pour garder de la texture. » Gros plan sur le vert.
+3. Oignons : émincés réguliers, ils fondent en même temps et font la base du jus.
+4. Pommes de terre (le plus fort) : 1,5 kg tranchés à la même épaisseur. Message : même épaisseur = cuisson régulière, pas de tranches crues à côté de tranches en purée. Montrer le temps réel et une pile de tranches.
+5. Si la notice le permet : la sauce mixée, oignons + jus, onctueuse sans farine.
 
 ### Astuces de chef à dire
 - La chermoula mise de côté avant de toucher la viande : couleur et fraîcheur au dressage.
@@ -80,6 +82,9 @@ Chermoula qui tourne (vue de dessus) · tranches qui tombent du disque · mains 
 
 ## Variante cocotte
 Même recette en cocotte au four : oignons au fond, souris et marinade, bouillon, couvercle. Retourner et arroser toutes les 45 min, retirer le couvercle les 20 dernières minutes, réduire le jus si besoin.
+
+## Sources chermoula
+Bladi (chermoula pour le poisson ; friture m'chermel) · Taste of Maroc (recette de Nada Kiffa) · Cooking with Alia (sardines à la chermoula) · Sayidaty (ail pilé au gros sel). Extraits de recherche, pages non ouvertes en entier.
 
 ## Sources des astuces jus (extraits de recherche, pages non ouvertes en entier)
 Ricardo (bouillon par une ouverture, double couche) · Noovo Moi (ficelle, légumes qui rendent du jus) · alive.com (légumes riches en eau) · The Matbakh (papier cuisson + alu, 2e couche, surveiller le gril) · Dubocalalassiette (ne pas piquer la viande) · America's Test Kitchen et RTBF (dégraisser, filtrer, réduire) · Anova (réduction au miel pour laquer).
