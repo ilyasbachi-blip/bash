@@ -77,11 +77,11 @@ des tranches · dégustation.
 - Pièce B : heure de mise au sel à noter (sortie = mise au sel + 8 h 55)
 - Salaison au frigo · Heures de sortie réelles : à noter · Résultat au goût : à noter
 
-## Épices de la fournée n°1 (après le sel, après le vinaigre)
+## Épices de la fournée n°1 (après le sel et le vinaigre, version généreuse)
 
-- Pièce A (830 g) – façon guedid : 2 c. à soupe de coriandre en graines torréfiée et concassée,
-  1 c. à café d'ail en poudre, 1 c. à café de carvi, 1 c. à café de cumin, 1 c. à café de piment rouge (doux ou fort).
+- Pièce A (830 g) – façon guedid : 3 c. à soupe de coriandre en graines, 2 c. à café de carvi, 2 c. à café de cumin en graines
+  (les trois torréfiés puis concassés grossièrement), 2 c. à café d'ail en poudre, 2 c. à café de piment rouge.
   Base commune des recettes trouvées : sel, ail, coriandre ; selon les familles : carvi, cumin, piment, vinaigre.
-- Pièce B (890 g) – façon bresaola : 1 c. à soupe de poivre noir concassé, 6 à 8 baies de genièvre écrasées,
-  1 c. à café de romarin sec, 1 c. à café d'ail en poudre, 1 feuille de laurier émiettée, 1 pincée de clou de girofle.
+- Pièce B (890 g) – façon bresaola : 2 c. à soupe de poivre noir en grains, 12 baies de genièvre (concassés),
+  2 feuilles de laurier et 2 clous de girofle (moulus fin), 2 c. à café de romarin sec, 2 c. à café d'ail en poudre.
   Le cahier des charges IGP ne fixe pas de liste d'épices (sel, épices, plantes aromatiques ; vin facultatif : exclu ici).
