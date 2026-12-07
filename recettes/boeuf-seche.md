@@ -68,3 +68,10 @@ Noter le poids et le temps de sel. Trop salé → baisser (ex. 50 min / 100 g). 
 Pesée crue · épices avant le sel · la viande enterrée dans le sel · sortie et essuyage ·
 ficelage et suspension · pesées hebdomadaires · pesée finale · tranchage · mise sous vide
 des tranches · dégustation.
+
+## Fournée n°1 (démarrée le 07/12/2026)
+
+- Poids paré : 1 826 g
+- En 1 pièce : sel 18 h 15 · fin à 1 187 g (souple) ou 1 096 g (ferme)
+- En 2 pièces (~913 g chacune) : sel ~9 h 10 par pièce, selon son propre poids · fin à 65 % / 60 % du poids de chaque pièce
+- Temps de sel réel : à noter · Résultat au goût : à noter
