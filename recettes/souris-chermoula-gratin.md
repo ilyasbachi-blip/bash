@@ -44,7 +44,7 @@
 19. Option laquage : réduire un peu de sauce avec le miel jusqu'à ce qu'elle soit sirupeuse, badigeonner les souris.
 20. Souris sous le gril environ 5 min, en surveillant ; les manipuler par l'os ou avec une spatule dessous, jamais en tirant sur la viande (la viande sèche vite et les herbes du dessus peuvent noircir ; retirer l'excès avant).
 21. Hors du feu, une noisette de beurre dans la sauce (option).
-22. Dressage : gratin, souris, sauce, chermoula fraîche mise de côté, zeste de citron.
+22. Dressage (assiette chaude, caméra déjà cadrée avant la sortie du gril) : une part de gratin, la souris entière posée à la spatule, la viande détachée de l'os à la fourchette dans l'assiette, une cuillère de sauce sur la viande ouverte, chermoula fraîche, zeste de citron.
 
 ## Face caméra (collab Magimix)
 ### Avant de tourner
@@ -75,7 +75,7 @@
 - Pommes de terre frémies dans la crème avant le four.
 
 ### Plans à ne pas rater
-Chermoula qui tourne (vue de dessus) · tranches qui tombent du disque · mains qui ferment la papillote · ouverture et vapeur · laquage au pinceau · LE plan viral : la viande détachée de l'os à la fourchette, juste après le gril, en gros plan, au ralenti, avec le son, sur la plus belle des 3 souris · cuillère dans le gratin (les couches) · chermoula fraîche au dressage.
+Chermoula qui tourne (vue de dessus) · tranches qui tombent du disque · mains qui ferment la papillote · ouverture et vapeur · laquage au pinceau · LE plan viral, dans l'assiette : la main tient l'os, la fourchette tire la viande dans le sens des fibres, puis la sauce coule sur la viande ouverte ; gros plan, caméra fixe, ralenti, son, plus belle des 3 souris, tout de suite après le gril · cuillère dans le gratin (les couches) · chermoula fraîche au dressage.
 
 ### Fin
 « Le travail long, c'est le Magimix ; la cuisson, c'est la papillote. Toi, t'as juste à mettre la table. » Puis question en commentaire : « Vous la mangez avec quoi, votre souris ? »
