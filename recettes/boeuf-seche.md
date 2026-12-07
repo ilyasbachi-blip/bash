@@ -76,3 +76,12 @@ des tranches · dégustation.
 - Pièce B : 890 g · sel 8 h 55 · fin à 579 g (souple, 65 %) ou 534 g (ferme, 60 %)
 - Pièce B : heure de mise au sel à noter (sortie = mise au sel + 8 h 55)
 - Salaison au frigo · Heures de sortie réelles : à noter · Résultat au goût : à noter
+
+## Épices de la fournée n°1 (après le sel, après le vinaigre)
+
+- Pièce A (830 g) – façon guedid : 2 c. à soupe de coriandre en graines torréfiée et concassée,
+  1 c. à café d'ail en poudre, 1 c. à café de carvi, 1 c. à café de cumin, 1 c. à café de piment rouge (doux ou fort).
+  Base commune des recettes trouvées : sel, ail, coriandre ; selon les familles : carvi, cumin, piment, vinaigre.
+- Pièce B (890 g) – façon bresaola : 1 c. à soupe de poivre noir concassé, 6 à 8 baies de genièvre écrasées,
+  1 c. à café de romarin sec, 1 c. à café d'ail en poudre, 1 feuille de laurier émiettée, 1 pincée de clou de girofle.
+  Le cahier des charges IGP ne fixe pas de liste d'épices (sel, épices, plantes aromatiques ; vin facultatif : exclu ici).
