@@ -41,3 +41,9 @@ Chermoula mixée · oignons émincés · pommes de terre tranchées (épaisseur 
 - Four 150-160 °C, 2 h 30 à 3 h (temps estimé : aucune source ne donne de durée précise en papillote), vérifier une papillote dès 2 h.
 - Fin : ouvrir les papillotes, verser le jus et les oignons dans une petite casserole avant de passer les souris 5 à 10 min sous le gril (sinon le jus s'évapore).
 - Sauce : mixer les oignons avec le jus (mixeur plongeant, ou le Magimix si sa notice accepte le liquide chaud), réduire quelques minutes, puis hors du feu une noisette de beurre ou une cuillère de chermoula fraîche.
+
+### Astuces jus trouvées en ligne (extraits de recherche, pages non ouvertes en entier)
+- Montage : laisser une petite ouverture, verser le bouillon en dernier, puis fermer (Ricardo). Si les plis ne tiennent pas : ficelle (Noovo Moi). Option : une 2e couche d'alu bien serrée (The Matbakh).
+- Ajouter des légumes qui rendent de l'eau : tomate en dés ou râpée, courgette (Noovo Moi, alive.com).
+- Ne pas piquer la viande pour vérifier la cuisson : le jus s'échappe (Dubocalalassiette).
+- Sauce : filtrer, dégraisser (le gras remonte, on le retire à la cuillère), réduire jusqu'à ce qu'elle nappe (America's Test Kitchen, RTBF). Option : réduire avec un peu de miel et laquer les souris avant le gril (Anova).
