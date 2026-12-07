@@ -71,7 +71,7 @@ des tranches · dégustation.
 
 ## Fournée n°1 (démarrée le 07/12/2026)
 
-- Poids paré : 1 826 g
-- En 1 pièce : sel 18 h 15 · fin à 1 187 g (souple) ou 1 096 g (ferme)
-- En 2 pièces (~913 g chacune) : sel ~9 h 10 par pièce, selon son propre poids · fin à 65 % / 60 % du poids de chaque pièce
-- Temps de sel réel : à noter · Résultat au goût : à noter
+- Pièce entière : 1 826 g, environ 15 cm d'épaisseur : trop épaisse, coupée en 2 dans le sens des fibres, angles arrondis
+- Pièce A : 830 g · sel 8 h 20 · fin à 540 g (souple, 65 %) ou 498 g (ferme, 60 %)
+- Pièce B : 890 g · sel 8 h 55 · fin à 579 g (souple, 65 %) ou 534 g (ferme, 60 %)
+- Heure de mise au sel : à noter · Heures de sortie réelles : à noter · Résultat au goût : à noter
