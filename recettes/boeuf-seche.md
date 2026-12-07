@@ -77,12 +77,14 @@ des tranches · dégustation.
 - Pièce B : heure de mise au sel à noter (sortie = mise au sel + 8 h 55)
 - Salaison au frigo · Heures de sortie réelles : à noter · Résultat au goût : à noter
 
-## Épices de la fournée n°1 (après le sel et le vinaigre, version croûte bien couvrante)
+## Épices de la fournée n°1 (après le sel et le vinaigre, version finale avec marge)
 
-- Pièce A (830 g) – façon guedid : 6 c. à soupe de coriandre en graines, 4 c. à café de carvi, 4 c. à café de cumin en graines
-  (les trois torréfiés puis concassés grossièrement), 4 c. à café d'ail en poudre, 4 c. à café de piment rouge.
+- Pièce A (830 g) – façon guedid : 9 c. à soupe de coriandre en graines, 2 c. à soupe de cumin en graines
+  (torréfiés puis concassés grossièrement), 2 c. à soupe d'ail en poudre,
+  2 c. à soupe de piment rouge doux (ou 1 c. à soupe s'il est fort). Pas de carvi (non disponible).
   Base commune des recettes trouvées : sel, ail, coriandre ; selon les familles : carvi, cumin, piment, vinaigre.
-- Pièce B (890 g) – façon bresaola : 3 c. à soupe de poivre noir en grains, 20 baies de genièvre (concassés),
-  3 feuilles de laurier et 2 à 3 clous de girofle (moulus fin), 2 c. à soupe de romarin sec, 2 c. à soupe de thym sec,
-  4 c. à café d'ail en poudre.
+- Pièce B (890 g) – façon bresaola : 4 c. à soupe de mélange 5 baies (à la place du poivre noir), 25 à 30 baies de genièvre
+  (concassés), 4 feuilles de laurier et 3 clous de girofle maximum (moulus fin), 3 c. à soupe de romarin sec,
+  3 c. à soupe de thym sec, 2 c. à soupe d'ail en poudre. Baies roses : même famille que cajou et pistache (à signaler).
   Le cahier des charges IGP ne fixe pas de liste d'épices (sel, épices, plantes aromatiques ; vin facultatif : exclu ici).
+- Le surplus se garde en bocal pour cuisiner.
