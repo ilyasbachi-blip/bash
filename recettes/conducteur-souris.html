@@ -1,0 +1,214 @@
+<title>Conducteur souris chermoula</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday : un outil de tournage, chaleureux mais net
+   IDEA un conducteur de plateau télé : des repères à l'heure, et les phrases à dire comme sur un prompteur
+   PICTURE la frise des 3 h 35 à l'échelle réelle, deux pistes (souris, gratin)
+   COLOUR fond blanc, vert chermoula profond en bandeau, rouge paprika pour tout ce qui se dit face caméra
+   TYPE Rubik 700/800 + Inter
+   LAYOUT titre + frise pleine largeur dans le bandeau vert ; dessous mise en place en grille, puis étapes en une colonne à heures suspendues */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1712);--ink:light-dark(#14211a,#e8efe9);--muted:light-dark(#56655b,#9fb0a4);--green:light-dark(#1f5f37,#163f26);--green2:light-dark(#2f7d4b,#3f9c62);--leaf:light-dark(#e3f0e6,#1a2b20);--pap:light-dark(#c63d22,#ff7a5c);--papbg:light-dark(#fdeee9,#2c1a15);--line:light-dark(#dfe7e1,#25362b);--card:light-dark(#f6faf7,#141f18)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:var(--green);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+h1{font:800 clamp(32px,5vw,50px)/1.05 Rubik,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+.sub{font-size:17px;opacity:.92;margin:0 0 26px;max-width:62ch}
+.lanes{display:grid;gap:10px}
+.lane{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:10px}
+.lane b{font:600 14px Inter,sans-serif;opacity:.9}
+.track{position:relative;height:40px;background:rgba(255,255,255,.1);border-radius:6px;overflow:hidden}
+.seg{position:absolute;top:0;bottom:0;display:flex;align-items:center;padding:0 8px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;color:#14211a}
+.axis{display:grid;grid-template-columns:76px 1fr;gap:10px;margin-top:6px}
+.ticks{position:relative;height:18px;font-size:13px;opacity:.85}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks span:first-child{transform:none}
+.ticks span:last-child{transform:translateX(-100%)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding-block:10px}
+.prog{font-weight:600;margin-right:auto;white-space:nowrap}
+.prog small{color:var(--muted);font-weight:500}
+button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--green2)}
+button[aria-pressed=true]{background:var(--pap);border-color:var(--pap);color:#fff}
+h2{font:700 clamp(24px,3vw,32px)/1.1 Rubik,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px;max-width:68ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.box h3{font:700 18px Rubik,sans-serif;margin:0 0 8px}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--green2);flex:none}
+.chk.done span{color:var(--muted);text-decoration:line-through}
+.phase{margin:34px 0 10px;font:700 20px Rubik,sans-serif;color:var(--green2);border-top:3px solid var(--green2);padding-top:10px}
+.step{display:grid;grid-template-columns:86px 1fr;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.time{font:800 20px/1.2 Rubik,sans-serif;color:var(--green2);white-space:nowrap}
+.time small{display:block;font:500 13px Inter,sans-serif;color:var(--muted);white-space:normal}
+.step h4{font:700 18px/1.3 Rubik,sans-serif;margin:0 0 4px;display:flex;gap:10px;align-items:flex-start}
+.step h4 input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--green2);flex:none}
+.step.done h4 span{color:var(--muted);text-decoration:line-through}
+.act{margin:0 0 8px;color:var(--ink)}
+.say{background:var(--papbg);border-left:4px solid var(--pap);border-radius:0 8px 8px 0;padding:10px 14px;margin:8px 0}
+.say p{margin:0 0 6px;font-size:17px;line-height:1.5}
+.say p:last-child{margin:0}
+.say .who{font:600 13px Inter,sans-serif;color:var(--pap);margin-bottom:4px}
+.plan{font-size:14px;color:var(--muted);margin:6px 0 0}
+.plan b{color:var(--ink)}
+.tag{display:inline-block;font:600 13px Inter,sans-serif;background:var(--leaf);color:var(--green2);border-radius:20px;padding:1px 10px;margin-left:4px;vertical-align:2px}
+.only .act,.only .plan,.only .noquote,.only .setup{display:none}
+.tips{background:var(--leaf)}
+.tips ul{margin:0;padding-left:20px}
+.tips li{margin:6px 0}
+.foot{font-size:13px;color:var(--muted)}
+@media(max-width:600px){.step{grid-template-columns:1fr}.time{font-size:18px}.time small{display:inline;margin-left:6px}.lane,.axis{grid-template-columns:58px 1fr}}
+</style>
+
+<header class="band hero">
+  <div class="wrap">
+    <h1>Souris d'agneau en papillote, chermoula et gratin dauphinois</h1>
+    <p class="sub">Ton conducteur de tournage de A à Z, pour la collab Magimix. 3 souris, gratin pour 6, four à 150 °C, environ 3 h 35 du premier coup de couteau à l'assiette.</p>
+    <div class="lanes" id="lanes"></div>
+    <div class="axis"><span></span><div class="ticks" id="ticks"></div></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</header>
+
+<div class="bar band" style="padding-block:0">
+  <div class="wrap">
+    <span class="prog" id="prog">0 / 0 <small>cochés</small></span>
+    <button id="only" aria-pressed="false">Phrases seulement</button>
+    <button id="copy">Copier les phrases</button>
+    <button id="reset">Tout décocher</button>
+  </div>
+</div>
+
+<main>
+  <section class="band setup">
+    <div class="wrap">
+      <h2>À préparer avant d'allumer la caméra</h2>
+      <p class="lead">Tout pesé, épluché et posé dans des petits bols : la recette s'enchaîne sans courir, et les bols rendent bien à l'image.</p>
+      <div class="grid" id="prep"></div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap" id="steps"></div>
+  </section>
+
+  <section class="band tips setup">
+    <div class="wrap">
+      <h2>Face caméra : ce qui fait signer des collabs</h2>
+      <ul>
+        <li>Ton visage et le plat dans le cadre dès la première seconde.</li>
+        <li>Tu regardes l'objectif, pas l'écran.</li>
+        <li>Le Magimix est dans le cadre quand tu en parles, et tu dis son nom clairement.</li>
+        <li>Une phrase par prise. Tu la dis avec tes mots, tu refais jusqu'à ce que ce soit naturel.</li>
+        <li>La mention de partenariat se dit à l'oral et s'écrit à l'écran.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap foot">
+      <p>Temps de cuisson des souris : estimation tirée de plusieurs recettes (Croq Kilos, Dubocalalassiette, Jamie Oliver, Gourmet Traveller, The Matbakh). Seule l'ouverture d'une papillote confirme le bon stade. Chermoula : version qui revient le plus dans les sources marocaines et algériennes trouvées (Bladi, Taste of Maroc, Cooking with Alia).</p>
+    </div>
+  </section>
+</main>
+
+<script>
+{
+const KEY='conducteur-souris-v1';
+let state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){state={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
+
+const TOTAL=220;
+const lanes=[
+  {n:'Souris',segs:[{a:0,b:50,t:'Prépa',c:'#bfe0c8'},{a:50,b:200,t:'Papillotes au four, 150 °C',c:'#f4c95d'},{a:200,b:215,t:'',c:'#ff8a6b'}]},
+  {n:'Gratin',segs:[{a:60,b:95,t:'Prépa',c:'#bfe0c8'},{a:110,b:190,t:'Au four',c:'#f4c95d'},{a:190,b:200,t:'',c:'#d9d2c2'}]}
+];
+document.getElementById('lanes').innerHTML=lanes.map(l=>`<div class="lane"><b>${l.n}</b><div class="track">${l.segs.map(s=>`<div class="seg" style="left:${s.a/TOTAL*100}%;width:${(s.b-s.a)/TOTAL*100}%;background:${s.c}">${s.t}</div>`).join('')}</div></div>`).join('');
+const tk=[0,60,120,215];
+const fmt=m=>Math.floor(m/60)+' h'+(m%60?' '+String(m%60).padStart(2,'0'):'');
+document.getElementById('ticks').innerHTML=tk.map(m=>`<span style="left:${m/TOTAL*100}%">${m?fmt(m):'0'}</span>`).join('');
+document.getElementById('legend').innerHTML=[['#bfe0c8','Préparation'],['#f4c95d','Au four'],['#d9d2c2','Repos du gratin'],['#ff8a6b','Finitions et assiette']].map(x=>`<span><i style="background:${x[0]}"></i>${x[1]}</span>`).join('');
+
+const PREP=[
+ {t:'Chermoula',i:['1 grosse botte de coriandre, lavée et bien séchée','½ botte de persil plat, lavé et séché','4 à 6 gousses d\'ail épluchées','Gros sel','1 à 2 c. à soupe de paprika doux','1 à 2 c. à café de cumin','Une petite pointe de piment fort ou de harissa','1 citron entier, pour le presse-agrumes','6 à 8 c. à soupe d\'huile d\'olive','Un petit pot fermé pour la chermoula mise de côté']},
+ {t:'Souris et papillotes',i:['3 souris sorties du frigo 30 min avant','Papier absorbant','2 c. à soupe d\'huile pour saisir, grande poêle','2 oignons épluchés, coupés en deux pour le Magimix','25 à 30 cl de bouillon halal dans un verre doseur','3 grandes feuilles de papier cuisson et 3 (ou 6) d\'alu, prédécoupées','Un grand plat à four, une pince, une spatule','Ficelle de cuisine, au cas où']},
+ {t:'Gratin',i:['1,5 kg de pommes de terre lavées (épluchées juste avant de trancher)','50 cl de lait entier et 50 cl de crème entière liquide, mesurés','3 gousses d\'ail','Muscade et sa râpe, sel, poivre','Beurre, plat à gratin']},
+ {t:'Finitions et assiette',i:['Petite casserole et mixeur plongeant','Miel et pinceau (option laquage)','1 citron et un zesteur','Torchon pour tenir l\'os','Assiette de service à faire chauffer avant le dressage']},
+ {t:'Tournage',i:['Brief Magimix relu : messages imposés, mots à éviter, accessoires à montrer','Mention « Publicité » ou « Collaboration commerciale » prévue à l\'écran','Magimix propre, bol et lame, disque éminceur fin, presse-agrumes','Trépied, batteries, carte mémoire, lumière sur le côté','Plan de travail dégagé, bols alignés']}
+];
+document.getElementById('prep').innerHTML=PREP.map((g,gi)=>`<div class="box"><h3>${g.t}</h3>${g.i.map((x,xi)=>{const id='p'+gi+'_'+xi;return `<label class="chk${state[id]?' done':''}"><input type="checkbox" data-id="${id}" ${state[id]?'checked':''}><span>${x}</span></label>`}).join('')}</div>`).join('');
+
+const S=[
+ {ph:'Ouverture'},
+ {tm:'À la fin',sm:'monté au début',h:'Accroche',a:'Tourne-la quand le plat est prêt, avec la souris fumante dans le cadre. Choisis une version.',q:['A. « Si il y a une recette d\'agneau que vous devez tester au moins une fois, c\'est bien celle-ci : des souris d\'agneau en papillote à la chermoula, avec un gratin dauphinois. »','B. Tu ouvres sur la viande qui se détache, puis : « Une souris d\'agneau en papillote à la chermoula, tellement fondante qu\'elle se détache de l\'os à la fourchette. Je te montre tout. »','C. « Moi, j\'adore mélanger les cuisines. Là, on prend une marinade du Maghreb, la chermoula, et on la marie avec un plat bien français, le gratin dauphinois. »']},
+ {tm:'0 h 00',h:'Collab et four',a:'Préchauffe le four à 150 °C. Les souris sont sorties du frigo depuis 30 min.',q:['« Et pour cette recette, je suis en collaboration avec Magimix, parce que là-dedans il y a pas mal de choses à hacher, à presser et à trancher. »']},
+ {ph:'La chermoula'},
+ {tm:'0 h 02',h:'Citron au presse-agrumes',a:'Presse le citron directement avec le presse-agrumes du Magimix.',q:['« On commence par la chermoula, et pour le citron, j\'utilise le presse-agrumes du Magimix. »'],p:'Gros plan sur le jus qui coule, le Magimix bien visible.',mx:1},
+ {tm:'0 h 05',h:'La chermoula au Magimix',a:'D\'abord l\'ail avec le gros sel, comme au mortier. Puis les herbes, le paprika, le cumin, le piment, le citron et l\'huile. Mixe par à-coups : tu veux une pâte avec encore des petits morceaux, pas une purée. Goûte et ajuste le sel.',q:['« La chermoula, à la base, c\'est une marinade qu\'on utilise surtout pour le poisson, en Algérie comme au Maroc. Moi, je la mets sur de l\'agneau. »','« Les puristes pilent l\'ail au gros sel au mortier ; moi je le fais au Magimix, par à-coups, comme ça je garde de la texture. »'],p:'Vue de dessus, la chermoula qui tourne, gros plan sur le vert.',mx:1},
+ {tm:'0 h 10',h:'La réserve',a:'Mets 4 à 5 c. à soupe de chermoula dans un pot fermé, avant de toucher la viande. Le reste repose pendant la saisie.',q:['« Je garde quelques cuillères de côté avant de toucher la viande, ça va nous servir à la fin. »','Pour faire réagir : « Et à nos amis tunisiens : je sais, chez vous la chermoula c\'est complètement autre chose, aux raisins secs. Dites-moi en commentaire si vous voulez que je la fasse. »']},
+ {ph:'Les souris'},
+ {tm:'0 h 15',h:'Entailles',a:'Sèche les souris au papier absorbant, fais 2 ou 3 entailles un peu profondes, une petite pincée de sel seulement : la chermoula est déjà salée.',q:['« Je fais des petites entailles, comme ça la chermoula va bien pénétrer. »']},
+ {tm:'0 h 20',h:'La saisie',a:'Poêle très chaude, un filet d\'huile, 2 à 3 min par face jusqu\'à ce que tout soit doré. Ne les serre pas, fais-le en 2 fois si besoin. Toujours AVANT la chermoula.',q:['« Avant la chermoula, moi je fais saisir mes souris. Pas pour garder le jus, ça c\'est un mythe, mais pour le goût et la couleur. Et si tu mets la chermoula avant, les herbes vont brûler. »'],p:'Le grésillement : micro près de la poêle.'},
+ {tm:'0 h 32',h:'Les oignons',a:'Émince les 2 oignons au Magimix.',q:['« Les oignons, je les émince au Magimix : ils sont tous pareils, donc ils fondent en même temps, et c\'est eux qui vont faire la base du jus. »'],mx:1},
+ {tm:'0 h 35',h:'Enrober',a:'Enrobe les souris saisies de chermoula et masse bien dans les entailles.',q:['« Et là, on masse bien, surtout dans les entailles. »']},
+ {tm:'0 h 38',h:'Monter les papillotes',a:'Une feuille d\'alu, le papier cuisson par-dessus, bords relevés en barquette. Un lit d\'oignons, puis la souris et sa chermoula.',q:['« Papier cuisson à l\'intérieur, alu à l\'extérieur, comme ça le citron ne touche pas l\'alu. Tu fermes bien, mais tu laisses un peu d\'air : c\'est la vapeur qui va faire tout le jus. »'],p:'Tes mains qui plient et ferment, en gros plan.'},
+ {tm:'0 h 45',h:'Le bouillon en dernier',a:'Plie le papier cuisson en laissant de l\'air et une petite ouverture. Une petite louche de bouillon par l\'ouverture, ferme, puis pince bien l\'alu. Ficelle si ça ne tient pas.',q:['« Et le bouillon, je le verse en dernier, par une petite ouverture : comme ça, rien ne coule. »']},
+ {tm:'0 h 50',sm:'top départ',h:'Au four',a:'Les 3 papillotes dans un plat (si une fuit, le jus reste dedans), grille du bas, 150 °C. Vise environ 2 h 30, première vérification dans 2 h.',q:['« Et là, ça part au four à 150 degrés pendant à peu près deux heures trente. »']},
+ {ph:'Le gratin, pendant la cuisson'},
+ {tm:'1 h 00',h:'Trancher les pommes de terre',a:'Épluche, puis tranche au disque éminceur le plus fin (2 à 3 mm). Ne rince pas.',q:['« Pour un bon gratin, le plus important c\'est que toutes les tranches aient la même épaisseur, sinon t\'as des tranches crues et d\'autres en purée. Avec le disque du Magimix, regardez. »'],p:'Ton moment Magimix le plus fort : les tranches qui tombent, puis une pile de tranches toutes pareilles. Montre le temps réel.',mx:1},
+ {tm:'1 h 15',h:'Frémir dans la crème',a:'Lait, crème, 2 gousses d\'ail écrasées, muscade, sel, poivre. Ajoute les tranches et laisse frémir 10 min à feu doux en remuant délicatement.',q:['« Et surtout, on ne rince pas les pommes de terre : c\'est l\'amidon qui va lier la crème. »']},
+ {tm:'1 h 28',h:'Le plat',a:'Frotte le plat avec la 3e gousse d\'ail, beurre-le, verse, lisse, quelques noisettes de beurre.',q:['« Je frotte le plat avec une gousse d\'ail, et un peu de beurre par-dessus. »']},
+ {tm:'1 h 50',sm:'T0 + 1 h',h:'Gratin au four',a:'Grille du haut, pour 1 h à 1 h 30.'},
+ {ph:'Vérifier'},
+ {tm:'2 h 50',sm:'T0 + 2 h',h:'Ouvrir une seule papillote',a:'Sans piquer la viande. Bon stade : la viande dégage le bout de l\'os, s\'enfonce sous le dos d\'une cuillère, et la souris reste entière quand tu la soulèves par l\'os. Trop cuit : elle glisse de l\'os. Pas assez : elle résiste, referme et revérifie toutes les 15 min. Dès que c\'est bon, ouvre toutes les papillotes.',q:['« Moi, je veux pas que la viande tombe toute seule de l\'os. Je veux qu\'elle tienne encore, comme ça c\'est moi qui la détache. »'],p:'L\'ouverture et la vapeur : garde ce plan, il peut servir d\'accroche.'},
+ {tm:'≈ 3 h 10',h:'Sortir le gratin',a:'Un couteau entre sans résistance et le dessus est doré. 10 min de repos.'},
+ {ph:'Finitions et assiette'},
+ {tm:'≈ 3 h 20',h:'Récupérer le jus',a:'Verse le jus et les oignons des papillotes dans une petite casserole, AVANT le gril.',q:['« Avant de passer au gril, je récupère tout le jus, sinon il s\'évapore. »']},
+ {tm:'≈ 3 h 22',h:'La sauce',a:'Laisse reposer 1 à 2 min, retire le gras qui remonte. Mixe les oignons avec le jus (mixeur plongeant, ou le Magimix si sa notice accepte le liquide chaud), puis réduis jusqu\'à ce que ça nappe. Option : réduis un peu de sauce avec le miel et laque les souris au pinceau.',q:['« Je mixe les oignons avec le jus : ça me fait une sauce bien onctueuse, sans farine. »'],p:'Le laquage au pinceau, la brillance.'},
+ {tm:'≈ 3 h 28',h:'Le gril',a:'3 à 5 min sous le gril, en surveillant. Retire l\'excès d\'herbes avant. Manipule les souris par l\'os ou avec une spatule, jamais en tirant sur la viande. Pendant ce temps, l\'assiette chauffe et la caméra est déjà cadrée.'},
+ {tm:'≈ 3 h 33',h:'Le plan viral, dans l\'assiette',a:'Une part de gratin, la souris entière posée à la spatule. Tu tiens l\'os avec le torchon, la fourchette tire la viande dans le sens des fibres. Puis une cuillère de sauce sur la viande ouverte, la chermoula fraîche, le zeste de citron.',q:['« Et là, regardez-moi ça. » Puis tu te tais et tu laisses le son.'],p:'Gros plan, caméra fixe, ralenti, son, la plus belle des 3 souris, tout de suite après le gril. Lumière sur le côté pour voir la vapeur.'},
+ {tm:'≈ 3 h 35',h:'Dégustation',a:'Ta vraie réaction, rien d\'écrit d\'avance. « Fondant comme du beurre » seulement si c\'est le cas.'},
+ {tm:'Fin',h:'Clôture',q:['« Le travail long, c\'est le Magimix ; la cuisson, c\'est la papillote ; toi, t\'as juste à mettre la table. Alors je vous conseille vraiment de tester cette recette, et dites-moi en commentaire : vous la mangez avec quoi, votre souris ? Et n\'oubliez pas de vous abonner pour ne pas rater les prochaines recettes. Ciao. »']}
+];
+let n=0;
+document.getElementById('steps').innerHTML=S.map(s=>{
+  if(s.ph)return `<h3 class="phase">${s.ph}</h3>`;
+  const id='s'+(n++);
+  return `<article class="step${state[id]?' done':''}${s.q?'':' noquote'}"><div class="time">${s.tm}${s.sm?`<small>${s.sm}</small>`:''}</div><div><h4><input type="checkbox" data-id="${id}" ${state[id]?'checked':''} aria-label="Fait"><span>${s.h}${s.mx?'<span class="tag">Magimix</span>':''}</span></h4>${s.a?`<p class="act">${s.a}</p>`:''}${s.q?`<div class="say"><div class="who">Face caméra</div>${s.q.map(x=>`<p>${x}</p>`).join('')}</div>`:''}${s.p?`<p class="plan"><b>Plan :</b> ${s.p}</p>`:''}</div></article>`;
+}).join('');
+
+const boxes=[...document.querySelectorAll('input[type=checkbox]')];
+const prog=document.getElementById('prog');
+const upd=()=>{const d=boxes.filter(b=>b.checked).length;prog.innerHTML=`${d} / ${boxes.length} <small>cochés</small>`};
+boxes.forEach(b=>b.addEventListener('change',()=>{state[b.dataset.id]=b.checked;if(!b.checked)delete state[b.dataset.id];b.closest('.chk,.step').classList.toggle('done',b.checked);save();upd()}));
+upd();
+
+const only=document.getElementById('only');
+only.addEventListener('click',()=>{const on=only.getAttribute('aria-pressed')!=='true';only.setAttribute('aria-pressed',on);document.body.classList.toggle('only',on)});
+
+const copy=document.getElementById('copy');
+copy.addEventListener('click',async()=>{
+  const txt=S.filter(s=>s.q).map(s=>s.h.toUpperCase()+'\n'+s.q.join('\n')).join('\n\n');
+  try{await navigator.clipboard.writeText(txt);copy.textContent='Phrases copiées'}catch(e){copy.textContent='Copie impossible ici'}
+  setTimeout(()=>copy.textContent='Copier les phrases',2200);
+});
+
+const reset=document.getElementById('reset');
+let armed=false;
+reset.addEventListener('click',()=>{
+  if(!armed){armed=true;reset.textContent='Sûr ? Clique encore';setTimeout(()=>{armed=false;reset.textContent='Tout décocher'},3000);return}
+  armed=false;state={};save();boxes.forEach(b=>{b.checked=false;b.closest('.chk,.step').classList.remove('done')});reset.textContent='Tout décocher';upd();
+});
+}
+</script>
