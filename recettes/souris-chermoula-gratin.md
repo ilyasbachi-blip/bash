@@ -1,13 +1,13 @@
 # Souris d'agneau en papillote à la chermoula et gratin dauphinois (collab Magimix)
 
-4 souris d'agneau halal · gratin pour 6 · four 150-160 °C pour les deux · environ 3 h 15 le jour J · chermoula la veille
+3 souris d'agneau halal · gratin pour 6 · four 150-160 °C pour les deux · environ 3 h 15 le jour J · chermoula la veille
 
 ## Ingrédients
-- Chermoula (version consensus des sources marocaines et algériennes) : 1 grosse botte de coriandre, ½ botte de persil plat,
+- Chermoula, même quantité pour 3 souris (le surplus sert au dressage et à la sauce) (version consensus des sources marocaines et algériennes) : 1 grosse botte de coriandre, ½ botte de persil plat,
   4 à 6 gousses d'ail, gros sel, 1 à 2 c. à soupe de paprika doux, 1 à 2 c. à café de cumin,
   une petite pointe de piment fort ou de harissa, jus d'1 citron (presse-agrumes du Magimix), 6 à 8 c. à soupe d'huile d'olive.
   Pas de curcuma ni de gingembre (absents des sources maghrébines trouvées).
-- Souris : 4 souris d'agneau halal, 3 oignons, 30 à 40 cl de bouillon halal (une petite louche par papillote),
+- Souris : 3 souris d'agneau halal, 2 oignons, 25 à 30 cl de bouillon halal (une petite louche par papillote),
   (option) 2 tomates, (option) 1 c. à soupe de miel, 1 citron pour le zeste
 - Gratin : 1,5 kg de pommes de terre (Charlotte, Monalisa, Amandine), 50 cl de crème entière liquide 30 %,
   50 cl de lait entier, 3 gousses d'ail, muscade, sel, poivre, beurre
@@ -15,7 +15,7 @@
 
 ## La veille
 1. Chermoula au Magimix : presser le citron au presse-agrumes. Mixer d'abord l'ail avec le gros sel (comme au mortier), puis ajouter les herbes, les épices, le citron et l'huile. Mixer par à-coups : une pâte avec encore de petits morceaux, pas une purée lisse. Goûter, ajuster le sel. Repos 15-20 min avant usage.
-2. Mettre 3 à 4 c. à soupe de côté au frigo, dans un pot fermé, avant de toucher la viande.
+2. Mettre 4 à 5 c. à soupe de côté au frigo, dans un pot fermé, avant de toucher la viande.
 3. Sécher les souris, faire 2 ou 3 petites entailles, les enrober de chermoula, frigo toute la nuit.
 
 ## Le jour J
