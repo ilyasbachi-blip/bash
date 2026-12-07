@@ -24,7 +24,7 @@
 5. Émincer les oignons au Magimix (et les tomates en dés, en option : elles rendent du jus).
 6. Pour chaque papillote : une grande feuille d'alu, une feuille de papier cuisson par-dessus (le citron ne touche pas l'alu). Relever les bords en barquette. Lit épais d'oignons (et de tomates), puis la souris et toute sa marinade.
 7. Plier le papier cuisson plusieurs fois pour fermer, en laissant de l'air et une petite ouverture. Verser une petite louche de bouillon par l'ouverture, finir de fermer, puis refermer l'alu en pinçant bien. Ficelle si les plis ne tiennent pas ; option : une 2e couche d'alu bien serrée.
-8. Papillotes dans un plat à four (si l'une fuit, le jus est récupéré), grille du bas, 2 h 30 à 3 h. Temps estimé : aucune source ne donne de durée précise en papillote, vérifier dès 2 h.
+8. Papillotes dans un plat à four (si l'une fuit, le jus est récupéré), grille du bas, 2 h 30 à 3 h. Pour 3 h pile : 150 °C (Croq Kilos : 3 h à 150 °C ; Dubocalalassiette : 150-160 °C pour 2 h 30 à 3 h, en cocotte). Pas à 110-120 °C : le gratin, qui partage le four, ne cuirait pas dans les temps. Vérifier dès 2 h.
 
 ### Le gratin (pendant la cuisson des souris)
 9. Éplucher les pommes de terre, les trancher au disque éminceur le plus fin (2-3 mm). Ne pas rincer : l'amidon lie la crème.
