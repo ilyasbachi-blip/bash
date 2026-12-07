@@ -32,3 +32,10 @@
 
 ## Plans Magimix
 Chermoula mixée · oignons émincés · pommes de terre tranchées (épaisseur régulière = cuisson régulière).
+
+## Variante retenue : souris en papillote (papier cuisson, puis aluminium)
+- Une papillote par souris : feuille de papier cuisson à l'intérieur (le citron de la chermoula ne touche pas l'alu), aluminium par-dessus.
+- Dans chaque papillote : lit d'oignons émincés au Magimix, la souris et sa marinade, 2 à 3 c. à soupe de bouillon.
+- Fermer hermétiquement en laissant un peu d'air, sur une plaque.
+- Four 150-160 °C, 2 h 30 à 3 h (temps estimé : aucune source ne donne de durée précise en papillote), vérifier une papillote dès 2 h.
+- Fin : ouvrir les papillotes et passer 5 à 10 min sous le gril pendant que le gratin repose. Le jus des papillotes sert de sauce.
