@@ -83,6 +83,23 @@ Chermoula qui tourne (vue de dessus) · souris qui grésillent dans la poêle (l
 ### Fin
 « Le travail long, c'est le Magimix ; la cuisson, c'est la papillote. Toi, t'as juste à mettre la table. » Puis question en commentaire : « Vous la mangez avec quoi, votre souris ? »
 
+### Phrases face caméra (à dire avec tes mots, une phrase par prise)
+- Accroche (au choix) :
+  A. « Si il y a une recette d'agneau que vous devez tester au moins une fois, c'est bien celle-ci : des souris d'agneau en papillote à la chermoula, avec un gratin dauphinois. »
+  B. Ouvrir sur la viande détachée dans l'assiette, puis face caméra : « Une souris d'agneau en papillote à la chermoula, tellement fondante qu'elle se détache de l'os à la fourchette. Je te montre tout. »
+  C. « Moi, j'adore mélanger les cuisines. Là, on prend une marinade du Maghreb, la chermoula, et on la marie avec un plat bien français, le gratin dauphinois. »
+- Collab : « Et pour cette recette, je suis en collaboration avec Magimix, parce que là-dedans il y a pas mal de choses à hacher, à presser et à trancher. »
+- Chermoula : « La chermoula, à la base, c'est une marinade qu'on utilise surtout pour le poisson, en Algérie comme au Maroc. Moi, je la mets sur de l'agneau. » / « Les puristes pilent l'ail au gros sel au mortier ; moi je le fais au Magimix, par à-coups, comme ça je garde de la texture. » / « Je garde quelques cuillères de côté avant de toucher la viande, ça va nous servir à la fin. »
+- Commentaires : « Et à nos amis tunisiens : je sais, chez vous la chermoula c'est complètement autre chose, aux raisins secs. Dites-moi en commentaire si vous voulez que je la fasse. »
+- Saisie : « Avant la chermoula, moi je fais saisir mes souris. Pas pour garder le jus, ça c'est un mythe, mais pour le goût et la couleur. Et si tu mets la chermoula avant, les herbes vont brûler. »
+- Papillote : « Papier cuisson à l'intérieur, alu à l'extérieur, comme ça le citron ne touche pas l'alu. Tu fermes bien, mais tu laisses un peu d'air : c'est la vapeur qui va faire tout le jus. » / « Et le bouillon, je le verse en dernier, par une petite ouverture. »
+- Gratin : « Pour un bon gratin, le plus important c'est que toutes les tranches aient la même épaisseur, sinon t'as des tranches crues et d'autres en purée. Avec le disque du Magimix, regardez. » / « Et surtout, on ne rince pas les pommes de terre : c'est l'amidon qui va lier la crème. »
+- Cuisson : « Moi, je veux pas que la viande tombe toute seule de l'os. Je veux qu'elle tienne encore, comme ça c'est moi qui la détache. »
+- Assiette : « Et là, regardez-moi ça. » Puis silence, laisser le son.
+- Dégustation : ta vraie réaction, rien d'écrit d'avance (« fondant comme du beurre » seulement si c'est le cas).
+- Fin : « Le travail long, c'est le Magimix ; la cuisson, c'est la papillote ; toi, t'as juste à mettre la table. Alors je vous conseille vraiment de tester cette recette, et dites-moi en commentaire : vous la mangez avec quoi, votre souris ? Et n'oubliez pas de vous abonner pour ne pas rater les prochaines recettes. Ciao. »
+- Pour les collabs : visage et plat dans le cadre dès la 1re seconde, regarder l'objectif, Magimix dans le cadre quand tu en parles, nom dit clairement, mention collab à l'oral et à l'écrit.
+
 ## Variante cocotte
 Même recette en cocotte au four : oignons au fond, souris et marinade, bouillon, couvercle. Retourner et arroser toutes les 45 min, retirer le couvercle les 20 dernières minutes, réduire le jus si besoin.
 
