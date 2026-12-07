@@ -1,49 +1,85 @@
-# Souris d'agneau à la chermoula et gratin dauphinois (collab Magimix)
+# Souris d'agneau en papillote à la chermoula et gratin dauphinois (collab Magimix)
 
-4 souris d'agneau halal · gratin pour 6 · four 150-160 °C pour les deux · environ 3 h 15 le jour J (marinade la veille)
+4 souris d'agneau halal · gratin pour 6 · four 150-160 °C pour les deux · environ 3 h 15 le jour J · chermoula la veille
 
 ## Ingrédients
 - Chermoula : 1 botte de coriandre, ½ botte de persil plat, 6 gousses d'ail, 2 c. à café de cumin,
   2 c. à café de paprika doux, 1 c. à café de curcuma, 1 c. à café de gingembre moulu,
   ½ à 1 c. à café de piment ou de harissa, jus d'1 citron, 6 à 8 c. à soupe d'huile d'olive, sel, poivre
-- Souris : 4 souris d'agneau halal, 2 oignons, 30 à 40 cl de bouillon halal, (option) 1 c. à soupe de miel, 1 citron pour le zeste
+- Souris : 4 souris d'agneau halal, 3 oignons, 30 à 40 cl de bouillon halal (une petite louche par papillote),
+  (option) 2 tomates, (option) 1 c. à soupe de miel, 1 citron pour le zeste
 - Gratin : 1,5 kg de pommes de terre (Charlotte, Monalisa, Amandine), 50 cl de crème entière liquide 30 %,
   50 cl de lait entier, 3 gousses d'ail, muscade, sel, poivre, beurre
+- Matériel : papier cuisson, papier aluminium, un grand plat à four, (au cas où) ficelle de cuisine
 
 ## La veille
-1. Chermoula au Magimix : tout mixer en pâte verte, goûter, ajuster le sel.
-2. Mettre 3 à 4 c. à soupe de côté au frigo, dans un pot fermé.
-3. Sécher les souris, faire 2 ou 3 petites entailles, les enrober de chermoula, filmer, frigo toute la nuit.
+1. Chermoula au Magimix : herbes, ail, épices, citron, huile, sel, poivre. Mixer par à-coups : une pâte avec encore de petits morceaux, pas une purée lisse. Goûter, ajuster le sel.
+2. Mettre 3 à 4 c. à soupe de côté au frigo, dans un pot fermé, avant de toucher la viande.
+3. Sécher les souris, faire 2 ou 3 petites entailles, les enrober de chermoula, frigo toute la nuit.
 
 ## Le jour J
+### Les souris en papillote
 4. Sortir les souris 30 min avant. Préchauffer le four à 150-160 °C.
-5. Émincer les oignons au Magimix et en tapisser la cocotte.
-6. Poser les souris avec toute la marinade, ajouter le bouillon, couvrir.
-7. Four 2 h 30 à 3 h, grille du bas. Retourner et arroser toutes les 45 min ; ajouter un peu de bouillon si ça sèche.
-8. Pendant ce temps : éplucher les pommes de terre, les trancher au disque éminceur le plus fin (2-3 mm). Ne pas rincer.
-9. Casserole : lait, crème, 2 gousses d'ail écrasées, muscade, sel, poivre. Ajouter les tranches, frémir 10 min à feu doux en remuant délicatement.
-10. Plat frotté à l'ail et beurré, verser, lisser, quelques noisettes de beurre.
-11. Le gratin entre au four 1 h 15 à 1 h 30 après l'agneau, grille du haut, pour 1 h à 1 h 30.
-12. Les 20 dernières minutes : couvercle des souris retiré (option : badigeonner de miel).
-13. Tests : souris fondantes, os encore en place ; couteau qui entre sans résistance dans le gratin, dessus doré.
-14. Jus trop liquide : le réduire quelques minutes en casserole.
-15. Gratin : 10 min de repos avant de servir.
-16. Dressage : gratin, souris, jus, chermoula fraîche et zeste de citron.
+5. Émincer les oignons au Magimix (et les tomates en dés, en option : elles rendent du jus).
+6. Pour chaque papillote : une grande feuille d'alu, une feuille de papier cuisson par-dessus (le citron ne touche pas l'alu). Relever les bords en barquette. Lit épais d'oignons (et de tomates), puis la souris et toute sa marinade.
+7. Plier le papier cuisson plusieurs fois pour fermer, en laissant de l'air et une petite ouverture. Verser une petite louche de bouillon par l'ouverture, finir de fermer, puis refermer l'alu en pinçant bien. Ficelle si les plis ne tiennent pas ; option : une 2e couche d'alu bien serrée.
+8. Papillotes dans un plat à four (si l'une fuit, le jus est récupéré), grille du bas, 2 h 30 à 3 h. Temps estimé : aucune source ne donne de durée précise en papillote, vérifier dès 2 h.
 
-## Plans Magimix
-Chermoula mixée · oignons émincés · pommes de terre tranchées (épaisseur régulière = cuisson régulière).
+### Le gratin (pendant la cuisson des souris)
+9. Éplucher les pommes de terre, les trancher au disque éminceur le plus fin (2-3 mm). Ne pas rincer : l'amidon lie la crème.
+10. Casserole : lait, crème, 2 gousses d'ail écrasées, muscade, sel, poivre. Ajouter les tranches, frémir 10 min à feu doux en remuant délicatement.
+11. Plat frotté avec la 3e gousse d'ail et beurré, verser, lisser, quelques noisettes de beurre.
+12. Le gratin entre au four 1 h 15 à 1 h 30 après les souris, grille du haut, pour 1 h à 1 h 30.
 
-## Variante retenue : souris en papillote (papier cuisson, puis aluminium)
-- Une papillote par souris : feuille de papier cuisson à l'intérieur (le citron de la chermoula ne touche pas l'alu), aluminium par-dessus.
-- Dans chaque papillote : lit épais d'oignons émincés au Magimix, la souris et sa marinade, une petite louche de bouillon (plus de jus qu'avec 2-3 c. à soupe).
-- Fermer hermétiquement en laissant un peu d'air : bords relevés en barquette, papier cuisson plié plusieurs fois, alu bien pincé.
-- Poser les papillotes dans un plat à four plutôt que sur une plaque : si l'une fuit, le jus est récupéré.
-- Four 150-160 °C, 2 h 30 à 3 h (temps estimé : aucune source ne donne de durée précise en papillote), vérifier une papillote dès 2 h.
-- Fin : ouvrir les papillotes, verser le jus et les oignons dans une petite casserole avant de passer les souris 5 à 10 min sous le gril (sinon le jus s'évapore).
-- Sauce : mixer les oignons avec le jus (mixeur plongeant, ou le Magimix si sa notice accepte le liquide chaud), réduire quelques minutes, puis hors du feu une noisette de beurre ou une cuillère de chermoula fraîche.
+### Vérifier la cuisson
+13. À 2 h, ouvrir une seule papillote. C'est prêt quand la viande se détache de l'os. Ne pas piquer la viande : le jus s'échappe. Sinon, refermer et prolonger.
+14. Gratin : un couteau entre sans résistance, le dessus est doré.
 
-### Astuces jus trouvées en ligne (extraits de recherche, pages non ouvertes en entier)
-- Montage : laisser une petite ouverture, verser le bouillon en dernier, puis fermer (Ricardo). Si les plis ne tiennent pas : ficelle (Noovo Moi). Option : une 2e couche d'alu bien serrée (The Matbakh).
-- Ajouter des légumes qui rendent de l'eau : tomate en dés ou râpée, courgette (Noovo Moi, alive.com).
-- Ne pas piquer la viande pour vérifier la cuisson : le jus s'échappe (Dubocalalassiette).
-- Sauce : filtrer, dégraisser (le gras remonte, on le retire à la cuillère), réduire jusqu'à ce qu'elle nappe (America's Test Kitchen, RTBF). Option : réduire avec un peu de miel et laquer les souris avant le gril (Anova).
+### Finitions (environ 15 min)
+15. Sortir le gratin : 10 min de repos avant de servir.
+16. Ouvrir les papillotes et verser le jus et les oignons dans une petite casserole AVANT de passer les souris au gril (sinon le jus s'évapore).
+17. Dégraisser : laisser reposer 1 à 2 min, le gras remonte, le retirer à la cuillère.
+18. Mixer les oignons avec le jus (mixeur plongeant, ou le Magimix si sa notice accepte le liquide chaud), puis réduire jusqu'à ce que la sauce nappe.
+19. Option laquage : réduire un peu de sauce avec le miel jusqu'à ce qu'elle soit sirupeuse, badigeonner les souris.
+20. Souris sous le gril environ 5 min, en surveillant (la viande sèche vite et les herbes du dessus peuvent noircir ; retirer l'excès avant).
+21. Hors du feu, une noisette de beurre dans la sauce (option).
+22. Dressage : gratin, souris, sauce, chermoula fraîche mise de côté, zeste de citron.
+
+## Face caméra (collab Magimix)
+### Avant de tourner
+- Mention de partenariat obligatoire et visible : « Publicité » ou « Collaboration commerciale » (loi du 9 juin 2023 sur l'influence commerciale).
+- Relire le brief Magimix : messages imposés, mots à éviter, modèle et accessoires à montrer.
+- Ne dire sur l'appareil que ce que tu constates toi-même (temps réel, résultat), pas de chiffre qui n'est pas dans le brief.
+
+### Accroche (3 premières secondes)
+- Commencer par l'ouverture d'une papillote (la vapeur), puis : « Des souris d'agneau qui se détachent toutes seules de l'os, sans surveiller le four. »
+- Variante : « La marinade verte du Maghreb, la papillote, et un gratin qui fond : tout le travail long, c'est le Magimix qui le fait. »
+
+### Les moments Magimix (insister)
+1. Chermoula : tout dans le bol en une fois, mixé par à-coups pour garder de la texture. Gros plan sur le vert.
+2. Oignons : émincés réguliers, ils fondent en même temps et font la base du jus.
+3. Pommes de terre (le plus fort) : 1,5 kg tranchés à la même épaisseur. Message : même épaisseur = cuisson régulière, pas de tranches crues à côté de tranches en purée. Montrer le temps réel et une pile de tranches.
+4. Si la notice le permet : la sauce mixée, oignons + jus, onctueuse sans farine.
+
+### Astuces de chef à dire
+- La chermoula mise de côté avant de toucher la viande : couleur et fraîcheur au dressage.
+- Les entailles pour que la marinade pénètre.
+- Papier cuisson dedans, alu dehors : le citron ne touche pas l'alu.
+- Bouillon en dernier, par une petite ouverture.
+- Fermé hermétiquement mais avec de l'air : c'est la vapeur qui fait le jus.
+- On ne pique pas la viande : on regarde si elle se détache de l'os.
+- On récupère le jus avant le gril.
+- Pommes de terre jamais rincées : l'amidon lie la crème.
+- Pommes de terre frémies dans la crème avant le four.
+
+### Plans à ne pas rater
+Chermoula qui tourne (vue de dessus) · tranches qui tombent du disque · mains qui ferment la papillote · ouverture et vapeur · laquage au pinceau · fourchette qui détache la viande de l'os · cuillère dans le gratin (les couches) · chermoula fraîche au dressage.
+
+### Fin
+« Le travail long, c'est le Magimix ; la cuisson, c'est la papillote. Toi, t'as juste à mettre la table. » Puis question en commentaire : « Vous la mangez avec quoi, votre souris ? »
+
+## Variante cocotte
+Même recette en cocotte au four : oignons au fond, souris et marinade, bouillon, couvercle. Retourner et arroser toutes les 45 min, retirer le couvercle les 20 dernières minutes, réduire le jus si besoin.
+
+## Sources des astuces jus (extraits de recherche, pages non ouvertes en entier)
+Ricardo (bouillon par une ouverture, double couche) · Noovo Moi (ficelle, légumes qui rendent du jus) · alive.com (légumes riches en eau) · The Matbakh (papier cuisson + alu, 2e couche, surveiller le gril) · Dubocalalassiette (ne pas piquer la viande) · America's Test Kitchen et RTBF (dégraisser, filtrer, réduire) · Anova (réduction au miel pour laquer).
