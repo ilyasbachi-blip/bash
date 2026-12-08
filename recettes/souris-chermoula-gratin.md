@@ -46,6 +46,8 @@ Repères des recettes de souris (cocotte ou papillote) : 3 h à 150 °C après s
 19. Mixer les oignons avec le jus (mixeur plongeant, ou le Magimix si sa notice accepte le liquide chaud), puis réduire jusqu'à ce que la sauce nappe. Hors du feu, une noisette de beurre (option).
 20. Option laquage : réduire un peu de sauce avec le miel jusqu'à ce qu'elle soit sirupeuse, badigeonner les souris.
 21. Souris sous le gril 3 à 5 min, en surveillant (retirer l'excès d'herbes du dessus avant) ; les manipuler par l'os ou avec une spatule dessous, jamais en tirant sur la viande.
+21 bis. Si les souris sortent pâles : jus récupéré d'abord, souris dans un plat, badigeonnées de beurre fondu (option : jus réduit au miel), gril en haut 3 à 5 min en surveillant, badigeonner une 2e fois à mi-chemin. Plus sûr qu'à la poêle : on ne les retourne pas, la viande ne se défait pas.
+21 ter. Gratin en rond : bien reposé (15-20 min), découper avec un emporte-pièce rond (ou un verre) passé sous l'eau chaude, soulever avec une spatule glissée dessous, poser dans l'assiette, retirer le cercle doucement.
 22. Dressage (assiette chaude, caméra déjà cadrée avant la sortie du gril) : une part de gratin, la souris entière posée à la spatule, la viande détachée de l'os à la fourchette dans l'assiette, une cuillère de sauce sur la viande ouverte, chermoula fraîche, zeste de citron.
 
 ## Face caméra (collab Magimix)
